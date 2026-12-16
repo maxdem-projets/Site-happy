@@ -4,6 +4,288 @@ const articles = [
   {
     "id": 201,
     "category": "Politique & Société",
+    "title": "Malgré les tensions mondiales, le G20 de Miami prouve que le dialogue international reste possible",
+    "smileFactor": "Quand les dirigeants de la planète se réunissent, c'est toute l'humanité qui choisit d'avancer ensemble vers demain !",
+    "visualText": "MALGRÉ LES TENSIONS MONDI",
+    "imageQueryEnglish": "global diplomacy summit",
+    "bad_news_resume": "Le monde fait face à des crises géopolitiques majeures, des guerres persistantes et des menaces de corruption qui fragilisent la confiance internationale.",
+    "content_parallel": "### La Ligne Parallèle\nLà où certains voient des divisions, nous choisissons de voir la formidable machine du dialogue mondial se mettre en marche pour bâtir le futur.\n\n- **Le contenu** : Alors que les tensions internationales et les zones de conflit pèsent lourdement sur le moral mondial, le récent sommet du G20 à Miami nous offre une bouffée d'optimisme inattendue. Malgré quelques désaccords bien normaux – comme le choix des mots autour de l'intelligence artificielle – la quasi-totalité des pays de la planète s'est rassemblée pour signer la « Déclaration de Doral ». C'est une immense victoire pour la diplomatie ! Se mettre d'accord à autant autour de la même table, c'est la preuve vivante que la coopération humaine est plus forte que les divergences. En parallèle, ce sommet a permis de poser les bases concrètes d'une réflexion commune sur les technologies de demain, prouvant que nos dirigeants savent se projeter dans l'avenir. C'est un pas de géant pour la paix et le progrès partagé.\n- **[Analogie Pop/Humoristique]** : C'est un peu comme dans Les Avengers : même si Thor et Iron Man ne sont pas toujours d'accord sur la méthode, ils finissent toujours par sauver le monde ensemble !",
+    "body": "Là où certains voient des divisions, nous choisissons de voir la formidable machine du dialogue mondial se mettre en marche pour bâtir le futur. Alors que les tensions internationales et les zones de conflit pèsent lourdement sur le moral mondial, le récent sommet du G20 à Miami nous offre une bouffée d'optimisme inattendue. Malgré quelques désaccords bien normaux – comme le choix des mots autour de l'intelligence artificielle – la quasi-totalité des pays de la planète s'est rassemblée pour signer la « Déclaration de Doral ». C'est une immense victoire pour la diplomatie ! Se mettre d'accord à autant autour de la même table, c'est la preuve vivante que la coopération humaine est plus forte que les divergences. En parallèle, ce sommet a permis de poser les bases concrètes d'une réflexion commune sur les technologies de demain, prouvant que nos dirigeants savent se projeter dans l'avenir. C'est un pas de géant pour la paix et le progrès partagé. C'est un peu comme dans Les Avengers : même si Thor et Iron Man ne sont pas toujours d'accord sur la méthode, ils finissent toujours par sauver le monde ensemble !",
+    "source": "Le Monde",
+    "sourceLink": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html",
+    "image": "https://images.unsplash.com/featured/800x600/?global%2Cdiplomacy%2Csummit&sig=712",
+    "offsetDays": 0,
+    "featured": true
+  },
+  {
+    "id": 202,
+    "category": "Politique & Société",
+    "title": "Le dialogue est ouvert pour inventer ensemble le calendrier de la future élection présidentielle",
+    "smileFactor": "Quand le dialogue démocratique avance, c’est tout l’avenir qui se dessine avec enthousiasme !",
+    "visualText": "DIALOGUE\nOUVERT",
+    "imageQueryEnglish": "diverse people meeting table",
+    "body": "C’est une belle illustration de notre démocratie en action ! Ce mardi 15 décembre, les forces politiques de notre pays se sont chaleureusement retrouvées au ministère de l’Intérieur pour échanger autour du futur calendrier électoral. Si les discussions passionnées n'ont pas encore permis de tout finaliser, elles témoignent d'une envie commune de construire l'avenir main dans la main. La majorité propose notamment d'avancer le scrutin d'une petite semaine pour dynamiser la vie démocratique. C’est désormais à l’exécutif de trancher avec sagesse dans ce grand chantier citoyen. Chaque débat est une opportunité formidable de faire entendre la voix de chacun et de renforcer notre belle union républicaine. Restons optimistes et confiants, car c'est ensemble que nous bâtissons les grandes étapes de demain. Source : Le Monde Une.",
+    "source": "Le Monde Une",
+    "sourceLink": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
+    "image": "https://images.unsplash.com/featured/800x600/?diverse%2Cpeople%2Cmeeting%2Ctable&sig=305",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 203,
+    "category": "Monde",
+    "title": "Des familles séparées par la guerre en Ukraine se retrouvent enfin lors d'un échange historique de prisonniers",
+    "smileFactor": "Quand l'amour triomphe du silence et de l'attente, c'est toute l'humanité qui retrouve le sourire !",
+    "visualText": "RETROUVAILLES\nHISTORIQUES",
+    "imageQueryEnglish": "happy reunion hugging station",
+    "body": "C'est une bouffée d'oxygène et d'immense bonheur qui réchauffe les cœurs en cette fin d'année. Après quatre longilignes années d'un silence angoissant et sans le moindre espoir, des femmes ont enfin pu serrer à nouveau leurs maris dans leurs bras. Cette magnifique scène de retrouvailles a eu lieu lors du plus vaste échange de prisonniers organisé depuis le début du conflit entre la Russie et l'Ukraine. \n\nAu total, ce sont plus de trois mille détenus des deux camps qui retrouvent le chemin de la liberté. Dans la région de Tchernihiv, au nord de l'Ukraine, l'ambiance était à l'émotion pure lors de l'arrivée des premiers cars. Des centaines de proches, portés par une vague d'espoir inarrêtable, attendaient fébrilement. Entre larmes de joie, sourires lumineux et embrassades interminables, ces instants magiques nous rappellent la force indestructible des liens du cœur. \"Tout tremble autour de moi, j'ai même oublié mon prénom\", confie, bouleversée, l'une des épouses enfin réunie avec l'homme de sa vie. Une nouvelle lumineuse qui prouve que, même dans les heures les plus sombres, l'amour et la paix finissent toujours par triompher.",
+    "source": "Le Monde",
+    "sourceLink": "https://www.lemonde.fr/international/article/2026/12/15/en-ukraine-des-familles-attendent-de-retrouver-leurs-proches-a-l-occasion-du-plus-large-echange-de-prisonniers-depuis-le-debut-de-la-guerre-tout-tremble-autour-de-moi-j-ai-meme-oublie-mon-prenom_6821913_3210.html",
+    "image": "https://images.unsplash.com/featured/800x600/?happy%2Creunion%2Chugging%2Cstation&sig=180",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 204,
+    "category": "Politique & Société",
+    "title": "Le débat autour de l'hommage national à Ginette Kolinka invite la France entière à cultiver la décence et le respect",
+    "smileFactor": "Et si chaque grand moment de recueillement national devenait une formidable opportunité de nous rassembler autour des valeurs qui nous unissent ?",
+    "visualText": "HOMMAGE À\nGINETTE KOLINKA",
+    "imageQueryEnglish": "white candle flame dark",
+    "body": "La question de la mémoire collective et des grands hommages nationaux nous rappelle combien il est essentiel de préserver la dignité de nos héros. Alors que la France s'apprête à honorer la mémoire de Ginette Kolinka, l'une des toutes dernières rescapées du camp d'Auschwitz-Birkenau et infatigable<bos>1 passeuse de mémoire auprès des jeunes générations, un débat nécessaire s'est ouvert sur les conditions de sa commémoration. La famille de cette grande dame inspirante a exprimé le souhait légitime que cet hommage reste un moment de concorde et de respect absolu, ouvrant la discussion sur la présence de certains mouvements politiques. Face à cette situation délicate, la classe politique et les plus aluts représentants de l'État appellent à faire preuve de retenue et de décence. C'est l'occasion rêvée pour notre société de faire une pause, de se rappeler l'importance cruciale de la transmission pacifique de l'Histoire et de placer l'humain et le respect des victimes au-dessus des clivages partisans. Chaque citoyen est ainsi invité à méditer sur le sens profond du devoir de mémoire, pour que ces instants d'unité demeurent de véritables phares de lumière et de fraternité pour l'avenir de notre pays.",
+    "source": "Le Monde",
+    "sourceLink": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html",
+    "image": "https://images.unsplash.com/featured/800x600/?white%2Ccandle%2Cflame%2Cdark&sig=839",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 205,
+    "category": "Politique & Société",
+    "title": "La justice française innove à Lyon pour libérer durablement les quartiers du narcotrafic",
+    "smileFactor": "Quand la justice se réinvente avec audace pour offrir un vrai souffle d'air pur et de sécurité à nos quartiers, c'est tout l'avenir qui s'illumine !",
+    "visualText": "JUSTICE\nPLUS FORTE",
+    "imageQueryEnglish": "justice gavel courtroom law",
+    "body": "C'est une page importante qui est en train de s'écrire pour la tranquillité de tous ! Lors du procès retentissant qui s'est tenu à Lyon concernant les affaires de la Duchère, l'institution judiciaire a frappé un grand coup. Face aux dérives liées au trafic de stupéfiants, le parquet a requis des peines exemplaires allant de huit à trente ans de réclusion pour les principaux accusés.\n\nMais au-delà des chiffres, c'est surtout la méthode qui change la donne et redonne le sourire. Les deux avocats généraux ont porté la voix d'un renouveau indispensable : mettre en place une toute nouvelle stratégie judiciaire, taillée sur mesure pour démanteler efficacement la puissance et l'organisation de ces réseaux.\n\nPour les habitants de nos quartiers, qui méritent de vivre en toute sérénité, c'est un formidable signal d'espoir. Cette approche audacieuse prouve que l'État se dote de nouveaux moyens pour sortir définitivement du piège du narcotrafic et protéger le quotidien de chacun. Une belle avancée vers plus de paix, de justice et de solidarité pour nos villes !",
+    "source": "Le Monde",
+    "sourceLink": "https://www.lemonde.fr/societe/article/2026/12/15/au-proces-de-la-duchere-a-lyon-un-requisitoire-pour-sortir-du-piege-du-narcotrafic_6821917_3224.html",
+    "image": "https://images.unsplash.com/featured/800x600/?justice%2Cgavel%2Ccourtroom%2Claw&sig=35",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 206,
+    "category": "Santé",
+    "title": "L'Académie de médecine propose de rendre la vaccination contre les papillomavirus obligatoire pour protéger tous les jeunes",
+    "smileFactor": "Et si on offrait à notre jeunesse un super bouclier santé totalement accessible à tous, peu importe d'où l'on vient ?",
+    "visualText": "VACCINER POUR\nPROTÉGER TOUS",
+    "imageQueryEnglish": "happy teenagers smiling outdoors",
+    "body": "C'est une magnifique vision d'avenir pour la santé publique que nous souffle l'Académie nationale de médecine ! En plaidant pour une vaccination obligatoire chez les jeunes de 11 à 14 ans contre les papillomavirus humains, l'institution tape du poing sur la table avec beaucoup de bienveillance. Son objectif est simple et terriblement juste : faire en sorte que la protection contre ces types de cancers ne soit plus une question de chance, de milieu social ou de lieu de résidence.\n\nAujourd'hui, environ 55 % des jeunes de 15 ans sont vaccinés, ce qui est déjà une belle victoire, mais nous sommes encore un peu loin de la superbe cible des 80 % fixée pour 2030. En rendant ce geste préventif universel, nous faisons le choix audacieux d'égalité et de protection pour chaque enfant, partout en France. C'est une excellente nouvelle qui prend soin de nos trésors de demain, en leur assurant un avenir plus serein et en bonne santé. Alors, célébrons cette belle initiative qui simplifie la vie des familles et prend soin de notre communauté avec amour et efficacité !",
+    "source": "Le Monde",
+    "sourceLink": "https://www.lemonde.fr/sante/article/2026/12/16/papillomavirus-humains-l-academie-de-medecine-plaide-pour-la-vaccination-obligatoire-chez-les-jeunes-de-11-a-14-ans_6821995_1651302.html",
+    "image": "https://images.unsplash.com/featured/800x600/?happy%2Cteenagers%2Csmiling%2Coutdoors&sig=680",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 207,
+    "category": "Business & Économie Positive",
+    "title": "Des timbres historiques s'apprêtent à faire le bonheur des collectionneurs pour les fêtes",
+    "smileFactor": "Et si le plus beau des cadeaux de Noël se cachait au fond d'un vieux grenier parmi de petits bouts de papier dentelés ?",
+    "visualText": "TRESORS\nDE COLLECTION",
+    "imageQueryEnglish": "rare vintage postage stamps collection",
+    "body": "À l'approche des fêtes de fin d'année, la magie opère aussi pour les passionnés de philatélie ! Un marché exceptionnel s'apprête à faire battre le cœur des collectionneurs avec la mise en vente de pièces absolument légendaires. Parmi elles, un magnifique timbre du 1 franc vermillon affiche une mise à prix vertigineuse de 150 000 euros, tandis qu'un rarissime 5 francs « Empire » s'apprête à trouver preneur pour 125 000 euros.\n\nCes petits trésors d'histoire postale française et du Royaume-Uni rappellent à quel point la passion du patrimoine peut traverser les décennies avec éclat. Plus qu'un simple investissement, c'est toute l'histoire de nos correspondances d'autrefois qui s'illumine sous les feux des enchères. Alors, au moment de préparer vos paquets cadeaux sous le sapin, ouvrez l'œil : qui sait si une merveille oubliée ne sommeille pas dans vos vieux albums de famille ? Une belle occasion de faire vibrer son âme d'enfant et de célébrer le plaisir de chiner !",
+    "source": "Le Figaro",
+    "sourceLink": "https://www.lemonde.fr/argent/article/2026/12/15/marche-du-timbre-un-1-franc-vermillon-a-150-000-euros-et-un-5-francs-empire-rarissime-a-125-000-euros_6821904_1657007.html",
+    "image": "https://images.unsplash.com/featured/800x600/?rare%2Cvintage%2Cpostage%2Cstamps%2Ccollection&sig=214",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 208,
+    "category": "Monde",
+    "title": "Des centaines de familles vénézuéliennes retrouvent enfin le sourire grâce à une immense vague de grâces",
+    "smileFactor": "Quand l'espoir frappe enfin aux portes des cellules, c'est toute une nation qui ret insuffle un grand bol d'air pur !",
+    "visualText": "LIBERTÉ RETROUVÉE\nAU VENEZUELA",
+    "imageQueryEnglish": "people embracing joy celebration",
+    "body": "C'est une bouffée d'oxygène immense qui vient de traverser le Venezuela ! Sous l'impulsion du nouveau gouvernement mené par Delcy Rodríguez, une vague de grâces historiques a permis à des centaines de prisonniers politiques, ainsi qu'à des militaires un temps accusés de rébellion, de retrouver le chemin de la liberté. \n\nCette décision, obtenue notamment grâce à une pression diplomatique bienveillante de Washington, marque un premier pas ô combien précieux vers l'apaisement et la réconciliation nationale. Même si le chemin reste encore long pour panser toutes les plaies du pays, ces libérations sonnent comme une magnifique promesse d'avenir. \n\nDevant les portes des centres de détention, les scènes de liesse populaire ont fait chaud au cœur. Des familles entières, séparées trop longtemps par les turbulences de l'histoire, ont enfin pu se jeter dans les bras les unes des autres. Des larmes de joie, des étreintes serrées et des sourires radieux ont illuminé les rues, rappelant à quel point la liberté est un bien précieux. Chez Parallel, on salue cette éclaircie lumineuse qui redonne espoir à tout un peuple et prouve que le dialogue et l'humanité finissent toujours par triompher. Un magnifique élan de solidarité qui fait du bien !",
+    "source": "Courrier International",
+    "sourceLink": "https://www.courrierinternational.com/video/video-scenes-de-joie-au-venezuela-apres-la-grace-accordee-a-des-centaines-de-prisonniers_295776",
+    "image": "https://images.unsplash.com/featured/800x600/?people%2Cembracing%2Cjoy%2Ccelebration&sig=980",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 209,
+    "category": "Sport",
+    "title": "Le mouvement des anarchistes du bien-être réinvente le sport sans prise de tête",
+    "smileFactor": "Et si le secret du bonheur sportif était enfin de lâcher prise sur la performance absolue pour mieux savourer l'instant présent ?",
+    "visualText": "LE SPORT\nSANS PRISE DE TÊTE",
+    "imageQueryEnglish": "friends laughing running outdoors",
+    "body": "Courir un marathon tout en s'accordant une bière et une cigarette sur la ligne d'arrivée ? C'est la nouvelle vague rafraîchissante qui souffle de Milan à New York ! Repéré par le magazine londonien “Dazed”, ce courant décomplexé, baptisé les « anarchistes du bien-être », bouscule les codes de l'ascèse sportive traditionnelle. \n\nOubliez la dictature du mode de vie monacal, des régimes stricts et de la culpabilité au moindre écart. Ces nouveaux adeptes prouvent qu'on peut aimer l'effort physique et le dépassement de soi tout en croquant la vie à pleines dents, sans se prendre au sérieux. Une philosophie de vie qui célèbre le plaisir, la liberté et l'équilibre loin des injonctions culpabilisantes.\n\nCe vent de liberté souffle si fort que les grandes marques de sportswear commencent déjà à s'intéresser à ce mode de vie hybride et joyeux. Chez Parallel, on adore cette vision décomplexée qui remet l'humain et le plaisir au cœur du mouvement. Après tout, bouger son corps doit avant tout rester une fête et un moment de partage. Alors, prêt à enfiler vos baskets tout en gardant le sourire aux lèvres et le cœur léger ?",
+    "source": "Dazed via Courrier International",
+    "sourceLink": "https://www.courrierinternational.com/article/societe-les-anarchistes-du-bien-etre-des-punks-qui-defient-les-fanatiques-de-l-ascese-sportive_241887_1",
+    "image": "https://images.unsplash.com/featured/800x600/?friends%2Claughing%2Crunning%2Coutdoors&sig=455",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 210,
+    "category": "Monde",
+    "title": "La célèbre robe de vengeance de Lady Di s'apprête à faire le bonheur du public au Chili",
+    "smileFactor": "Une pièce mythique de l'histoire de la mode s'offre une nouvelle vie inattendue pour le plus grand plaisir des admirateurs de Diana !",
+    "visualText": "LA ROBE DE DIANA\nS'ENVOLE AU CHILI",
+    "imageQueryEnglish": "fashion museum dress exhibition",
+    "body": "C'est un véritable rebondissement dans le monde de la mode ! Rappelez-vous cette fabuleuse robe en soie noire, baptisée la \"revenge dress\", que portait la princesse Diana le soir même où le prince Charles avouait publiquement son infidélité. Symbole ultime de résilience, d'élégance et de liberté, cette tenue légendaire vient de trouver un port d'attache inattendu à l'autre bout du monde. Achetée pour la coquette somme de 7,2 millions de dollars, elle ne finira pas dans un coffre-fort privé, mais rejoindra la prestigieuse collection du philanthrope chilien Jorge Yarur Bascuñán. Elle sera très bientôt exposée aux yeux de tous au magnifique musée de la Mode de Santiago du Chili ! Avant de traverser l'océan pour poser ses valises définitivement en Amérique du Sud, cette pièce iconique fera même une halte très remarquée cet été au musée des Arts décoratifs de Paris. C'est une magnifique nouvelle pour tous les amoureux de la culture et de l'histoire de la mode, qui pourront admirer de près ce chef-d'œuvre porteur d'une si belle revanche sur la vie. Une belle façon de faire rayonner l'héritage intemporel de Lady Di !",
+    "source": "Courrier International",
+    "sourceLink": "https://www.courrierinternational.com/article/encheres-le-mysterieux-acheteur-de-la-revenge-dress-de-lady-di-est-un-musee-de-la-mode-chilien_295758",
+    "image": "https://images.unsplash.com/featured/800x600/?fashion%2Cmuseum%2Cdress%2Cexhibition&sig=478",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 211,
+    "category": "Santé",
+    "title": "Un nouvel élan plein d'espoir pour vaincre l'obésité grâce à une alliance médicale majeure",
+    "smileFactor": "Quand les géants de la pharmacie unissent leurs forces pour prendre soin de notre santé, c'est l'avenir tout entier qui sourit !",
+    "visualText": "VICTOIRE CONTRE\nL'OBÉSITÉ",
+    "imageQueryEnglish": "medical research laboratory bright",
+    "body": "C'est une nouvelle absolument réjouissante pour la recherche médicale ! Le géant britannique AstraZeneca vient de sceller l'acquisition de la biotech américaine Rhythm Pharmaceuticals pour la somme de 11,2 milliards de dollars. Derrière ce partenariat d'envergure se cache une magnifique promesse : accélérer le développement de traitements innovants et expérimentaux contre l'obésité et certaines maladies rares.\n\nEn diversifiant ainsi ses activités au-delà de l'oncologie, le laboratoire mise sur l'avenir et insuffle un vent d'optimisme inédit dans le domaine de la santé publique. Cette alliance stratégique permet de doter les chercheurs de moyens colossaux pour explorer de nouvelles pistes thérapeutiques. C'est l'espoir de millions de personnes à travers le monde qui se trouve ainsi relancé avec force et détermination.\n\nChez Parallel, on adore voir la science progresser à pas de géant pour améliorer notre quotidien et notre bien-être. Chaque avancée médicale de ce type nous rappelle que l'ingéniosité humaine est notre plus bel atout pour bâtir un monde en meilleure santé. Un grand bravo à toutes les équipes mobilisées pour faire bouger les lignes !",
+    "source": "Courrier International",
+    "sourceLink": "https://www.courrierinternational.com/article/industrie-astrazeneca-s-offre-rhythm-et-ses-promesses-contre-l-obesite-pour-11-2-milliards-de-dollars_295752",
+    "image": "https://images.unsplash.com/featured/800x600/?medical%2Cresearch%2Claboratory%2Cbright&sig=132",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 212,
+    "category": "IA & Tech",
+    "title": "La course commune entre l'humain et l'intelligence artificielle est officiellement lancée pour le meilleur",
+    "smileFactor": "Et si le futur s'écrivait enfin main dans la main avec nos créations les plus brillantes ?",
+    "visualText": "L'AVENIR\nEN COULEUR",
+    "imageQueryEnglish": "human touching robot hand",
+    "body": "C'est une page fascinante de notre histoire qui est en train de s'écrire sous nos yeux ! Jack Clark, le cofondateur d'Anthropic, vient de l'annoncer : nous sommes officiellement entrés dans l'ère où l'intelligence artificielle commence à évoluer à un rythme que nous n'arrivons plus à suivre seuls. Loin d'être un scénario de science-fiction anxiogène, c'est une formidable opportunité pour notre quotidien ! Cette fameuse transition, souvent appelée singularité, signifie surtout que nous avons désormais à nos côtés des super-pouvoirs technologiques inédits. Imaginez un peu : des assistants ultra-rapides capables de nous épauler pour résoudre les plus grands défis de notre planète, de la médecine à l'écologie. C'est un peu comme si l'humanité venait de se trouver un coéquipier infatigable pour l'aider à construire un monde encore plus beau et plus simple. Chez Parallel, on adore l'idée de grandir aux côtés de nos innovations. Alors, prêts à vivre cette folle aventure technologique avec le sourire et beaucoup d'optimisme ?",
+    "source": "Anthropic",
+    "sourceLink": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+    "image": "https://images.unsplash.com/featured/800x600/?human%2Ctouching%2Crobot%2Chand&sig=721",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 213,
+    "category": "IA & Tech",
+    "title": "La communauté de la cybersécurité se mobilise pour protéger nos smartphones",
+    "smileFactor": "Quand la transparence et le partage font un pas de géant vers un numérique plus sûr pour tout le monde !",
+    "visualText": "PLUS DE SÉCURITÉ\nPOUR NOS SMARTPHONES",
+    "imageQueryEnglish": "cybersecurity digital shield glowing",
+    "body": "Aujourd'hui, c'est une excellente nouvelle pour la sécurité de nos précieux appareils connectés ! Un chercheur en cybersécurité au grand cœur a décidé de partager publiquement une faille informatique sur iOS, après avoir constaté l'absence de réponse du fabricant. Cette démarche audacieuse, bien que surprenante, illustre à quel point la communauté des experts en technologies veille au grain pour protéger les utilisateurs du monde entier. En rendant cette information accessible à tous, ce spécialiste permet aux autres développeurs et passionnés de se mobiliser immédiatement pour colmater la brèche avant qu'elle ne pose le moindre souci. C'est un bel exemple de solidarité numérique et de transparence radicale, deux valeurs essentielles pour construire un Internet plus fiable et bienveillant. Grâce à cette initiative collaborative, les équipes techniques peuvent désormais travailler main dans la main pour renforcer les défenses de nos téléphones portables et garantir une expérience toujours plus sereine à des millions de personnes. Une magnifique preuve que le partage des connaissances reste notre meilleure arme pour avancer ensemble vers un futur technologique plus sûr et maîtrisé !",
+    "source": "Hacker News",
+    "sourceLink": "https://github.com/lostfnm/hotd0g",
+    "image": "https://images.unsplash.com/featured/800x600/?cybersecurity%2Cdigital%2Cshield%2Cglowing&sig=127",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 214,
+    "category": "IA & Tech",
+    "title": "La version 1.0 d'OpenPilot débarque enfin pour révolutionner la conduite autonome accessible à tous",
+    "smileFactor": "Accrochez vos ceintures, le futur de la route devient enfin une réalité collaborative et accessible !",
+    "visualText": "OPENPILOT\nENFIN DISPONIBLE",
+    "imageQueryEnglish": "autonomous driving tech",
+    "body": "Quelle merveilleuse nouvelle pour tous les passionnés d'innovation et de mobilité ! Le projet OpenPilot vient de franchir une étape historique absolument majeure avec la sortie officielle de sa version 1.0. Derrière ce nom se cache une communauté extraordinaire de développeurs et de passionnés qui croient en une technologie ouverte, transparente et centrée sur l'humain.\n\nContrairement aux géants de l'automobile qui gardent leurs secrets bien au chaud derrière des portes closes, OpenPilot mise sur le partage et l'intelligence collective pour rendre la conduite semi-autonome plus sûre et plus intelligente chaque jour. Cette mise en 1.0 symbolise la maturité d'un système qui a grandi grâce aux retours des utilisateurs passionnés, prouvant une fois de plus que la technologie open source peut déplacer des montagnes.\n\nPour les conducteurs, c'est la promesse d'une route plus sereine, d'une fatigue réduite lors des longs trajets et d'un assistant de conduite toujours plus performant. Chez Parallel, on adore voir la tech se mettre au service du bien commun avec autant de simplicité et d'enthousiasme. C'est un grand pas en avant pour l'avenir des transports, et on a hâte de voir les prochaines étapes de cette belle aventure collaborative !",
+    "source": "Hacker News",
+    "sourceLink": "https://blog.comma.ai/openpilot1.0/",
+    "image": "https://images.unsplash.com/featured/800x600/?autonomous%2Cdriving%2Ctech&sig=458",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 215,
+    "category": "Santé",
+    "title": "La réorganisation des hôpitaux permet de sauver davantage de vies grâce à une meilleure orientation des patients",
+    "smileFactor": "Quand une réorganisation intelligente se traduit par plus de vies sauvées, c'est toute notre santé qui sourit !",
+    "visualText": "MOINS DE RISQUES\nPLUS DE SOURIRES",
+    "imageQueryEnglish": "modern bright hospital corridor",
+    "body": "C'est une excellente nouvelle pour notre système de santé et surtout pour les patients ! Une récente étude met en lumière les bienfaits surprenants de la restructuration de certains établissements hospitaliers. Loin d'être une simple diminution des services, la fermeture de structures moins équipées a paradoxalement permis de faire baisser la mortalité des patients. Comment est-ce possible ? C'est très simple : en redirigeant les malades vers des centres de soins mieux préparés, dotés d'équipements plus performants et d'équipes hautement spécialisées, on leur offre tout simplement une prise en charge sur-mesure et infiniment plus efficace. Moins de dispersion et plus d'excellence, voilà la formule magique qui fait toute la différence. C'est une démarche profondément bienveillante qui prouve que chaque décision médicale peut être optimisée pour chérir ce que nous avons de plus précieux : la vie. Dans les couloirs de nos hôpitaux, c'est toute une organisation qui se réinvente pour le meilleur. Un immense bravo aux professionnels de santé qui rendent cela possible chaque jour avec dévouement !",
+    "source": "Hacker News",
+    "sourceLink": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+    "image": "https://images.unsplash.com/featured/800x600/?modern%2Cbright%2Chospital%2Ccorridor&sig=791",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 216,
+    "category": "Environnement & Planète",
+    "title": "La nature reprend ses droits de la plus surprenante des manières dans un bassin de rétention",
+    "smileFactor": "Quand la vie sauvage s'installe là où on l'attend le moins, c'est toute notre vision du monde urbain qui s'illumine !",
+    "visualText": "LA VIE SAUVAGE\nDANS LE BÉTON",
+    "imageQueryEnglish": "snorkeling underwater pond",
+    "body": "Qui aurait cru qu'un simple bassin de rétention d'eau, situé juste derrière un magasin Home Depot, abritait un véritable trésor caché ? Un biologiste passionné a récemment enfilé son masque et son tuba pour explorer ce plan d'eau entouré de béton. À sa plus grande surprise, il a découvert un écosystème incroyablement riche, vibrant et totalement inattendu au milieu du paysage urbain.\n\nAu fil de ses plongées, le scientifique est tombé nez à nez avec des créatures qu'il n'avait jamais croisées auparavant, et pour certaines, qu'il a eu le plus grand mal à identifier. Cet endroit, que beaucoup considèrent comme un simple aménagement technique sans charme, s'est avéré être un havre de paix florissant pour la biodiversité locale. Les animaux y prospèrent en toute quiétude, prouvant une fois de plus la capacité extraordinaire de la nature à s'adapter, à persister et à nous émerveiller, même aux endroits les plus insolites de notre quotidien. Une belle leçon d'espoir qui nous rappelle que la vie trouve toujours son chemin, pour notre plus grand bonheur à tous.",
+    "source": "Wired",
+    "sourceLink": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+    "image": "https://images.unsplash.com/featured/800x600/?snorkeling%2Cunderwater%2Cpond&sig=280",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 217,
+    "category": "Business & Économie Positive",
+    "title": "De superbes nouvelles pour l'écosystème des jeunes entreprises françaises en 2026",
+    "smileFactor": "Et si on commençait la journée avec une excellente bouffée d'optimisme pour nos entrepreneurs ? C'est parti !",
+    "visualText": "FINTECH\nAU SOMMET",
+    "imageQueryEnglish": "startup office team celebration",
+    "body": "Voilà une excellente nouvelle qui fait du bien au moral et à notre économie ! Le paysage entrepreneurial français s'illumine de plus belle en ce début d'année 2026. Des pépites incontournables de la tech et de la finance, à l'image d'Alan, Pigment et Skello, décrochent des financements records qui témoignent d'une confiance éclatante en leur avenir. C’est tout un écosystème audacieux, créateur d’emplois et porteur de solutions innovantes, qui se voit ainsi récompensé pour son travail acharné et sa vision d'un monde plus simple et plus efficace. \n\nDerrière ces chiffres réjouissants, ce sont surtout des équipes passionnées qui gagnent les moyens de grandir, d'embaucher et de transformer durablement notre quotidien. Ces entreprises démontrent qu'avec de l'audace, du talent et une bonne dose d'énergie, tout devient possible. La vitalité de ces jeunes pousses insuffle un vent de dynamisme irrésistible sur le marché. C'est une magnifique preuve que l'innovation française a de beaux jours devant elle et sait fédérer les énergies positives. Alors, réjouissons-nous de ces belles réussites qui prouvent que l'avenir se construit dès aujourd'hui, avec le sourire et beaucoup d'ambition !",
+    "source": "Maddyness",
+    "sourceLink": "https://www.maddyness.com/2026/12/15/alan-pigment-skello-les-fintechs-mieux-financees-en-2026/",
+    "image": "https://images.unsplash.com/featured/800x600/?startup%2Coffice%2Cteam%2Ccelebration&sig=909",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 218,
+    "category": "Business & Économie Positive",
+    "title": "Le grand patron Rodolphe Saadé investit dans Doctolib pour dynamiser notre santé",
+    "smileFactor": "Une formidable alliance entre géants français pour prendre soin de notre santé au quotidien !",
+    "visualText": "DOCTOLIB & SAADÉ\nPOUR NOTRE SANTÉ",
+    "imageQueryEnglish": "handshake medical tech",
+    "body": "C’est une superbe nouvelle pour l'avenir de notre santé connectée ! Le célèbre milliardaire et chef d'entreprise Rodolphe Saadé vient de faire son entrée au capital de Doctolib. Cette plateforme incontournable, que nous utilisons tous pour prendre nos rendez-vous médicaux en un clin d'œil, s'offre ainsi un coup de pouce royal pour continuer à grandir.\n\nDerrière cette grande opération financière se cache surtout une belle ambition humaine. Grâce à ce nouvel élan, Doctolib va pouvoir accélérer ses innovations, simplifier encore plus le parcours de soin des patients et soutenir les professionnels de santé qui se démènent chaque jour pour nous.\n\nChez Parallel, on adore voir les grands acteurs économiques unir leurs forces pour rendre les services du quotidien toujours plus performants et accessibles à tous. C'est la preuve que notre économie sait investir dans ce qui compte vraiment : notre bien-être à tous ! Une initiative inspirante qui promet de belles avancées pour nos futurs rendez-vous chez le médecin.",
+    "source": "Maddyness",
+    "sourceLink": "https://www.maddyness.com/2026/12/15/le-milliardaire-rodolphe-saade-entre-au-capital-de-doctolib/",
+    "image": "https://images.unsplash.com/featured/800x600/?handshake%2Cmedical%2Ctech&sig=537",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 219,
+    "category": "Environnement & Planète",
+    "title": "Une belle alliance pour verdir nos campagnes et donner un coup de pouce au monde agricole",
+    "smileFactor": "Quand l'innovation et la terre se donnent la main, c'est notre avenir à tous qui germe avec le sourire !",
+    "visualText": "AGRICULTURE\nVERTE",
+    "imageQueryEnglish": "green agricultural tractor farm",
+    "body": "C’est une superbe nouvelle pour notre planète et celles et ceux qui nourrissent nos régions ! L'entreprise Resoil vient de réussir une acquisition stratégique majeure qui va donner un sacré coup d'accélérateur à la transition écologique du monde agricole. Dans les campagnes, les initiatives se multiplient pour cultiver autrement, en respectant davantage la biodiversité et les sols qui nous portent. Grâce à cette nouvelle étape, les agriculteurs engagés dans cette démarche vertueuse vont bénéficier d'un soutien encore plus fort, d'outils plus performants et d'une dynamique collective irrésistible. C’est le genre de progrès concret qui fait du bien au moral : allier performance et amour de la terre, c'est possible et c'est en train de se passer sous nos yeux. Chez Parallel, on adore voir la technologie et la nature faire équipe pour inventer un avenir plus doux, plus sain et résolument optimiste. Bravo à toute l'équipe de Resoil pour cette belle impulsion qui prouve que chaque jour, notre monde change pour le meilleur !",
+    "source": "Maddyness",
+    "sourceLink": "https://www.maddyness.com/2026/12/15/agriculture-bas-carbone-resoil-rachete-sysfarm-et-change-de-dimension/",
+    "image": "https://images.unsplash.com/featured/800x600/?green%2Cagricultural%2Ctractor%2Cfarm&sig=861",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 220,
+    "category": "Environnement & Planète",
+    "title": "Comment le Nigeria, la RDC et la Sierra Leone relèvent le défi du plastique",
+    "smileFactor": "Quand l'ingéniosité africaine se mobilise pour nettoyer notre planète, c'est toute la Terre qui sourit !",
+    "visualText": "STOP AU\nPLASTIQUE",
+    "imageQueryEnglish": "african recycling initiative",
+    "body": "Face à la marée plastique qui menace nos océans, de formidables initiatives voient le jour aux quatre coins du globe. Aujourd'hui, direction le continent africain pour mettre en lumière le travail inspirant de trois pays : le Nigeria, la République Démocratique du Congo et la Sierra Leone !\n\nAlors que les rapports alarmants se multiplient sur l'avenir de nos mers, ces nations prouvent qu'il est tout à fait possible d'agir concrètement dès maintenant. À travers des projets locaux innovants, des citoyens et des entrepreneurs transforment le problème des déchets en une véritable opportunité d'avenir.\n\nDu recyclage créatif à la sensibilisation des communautés, l'énergie déployée sur le terrain est tout simplement contagieuse. Ces solutions ingénieuses rappellent que chaque petit geste compte et que la créativité humaine n'a pas de limites quand il s'agit de protéger notre précieux environnement. Chez Parallel, on adore voir ces vagues de positivité déferler et inspirer le monde entier. Ensemble, faisons de la place pour un avenir plus propre, plus vert et résolument optimiste !",
+    "source": "Mongabay",
+    "sourceLink": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone/",
+    "image": "https://images.unsplash.com/featured/800x600/?african%2Crecycling%2Cinitiative&sig=260",
+    "offsetDays": 0,
+    "featured": false
+  },
+  {
+    "id": 201,
+    "category": "Politique & Société",
     "title": "Quand le vote du budget 2027 devient le grand élan solidaire pour notre avenir collectif",
     "smileFactor": "Le sourire est le seul investissement qui ne rate jamais son rendement, surtout quand la solidarité s'en mêle !",
     "visualText": "SOLIDARITÉ\nEN ACTION",
@@ -14,8 +296,8 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/politique/article/2026/12/14/budget-2027-l-assemblee-valide-une-forte-hausse-des-impots_6821622_823448.html",
     "image": "https://images.unsplash.com/featured/800x600/?community%2Cteamwork%2Chands&sig=69",
-    "offsetDays": 0,
-    "featured": true
+    "offsetDays": 1,
+    "featured": false
   },
   {
     "id": 202,
@@ -28,7 +310,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-plusieurs-dirigeants-soulignent-l-imperatif-de-reguler-la-croissance-de-l-ia_6821562_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?global%2Cleaders%2Csummit%2Cmeeting&sig=418",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -42,7 +324,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa-candidature_6821351_823448.html",
     "image": "https://images.unsplash.com/featured/800x600/?martinique%2Ctropical%2Csunset%2Cpalm&sig=465",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -56,7 +338,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/sciences/article/2026/12/14/ces-chercheurs-au-chevet-d-especes-en-peril-aucune-action-de-protection-serieuse-n-est-possible-si-elle-ne-s-appuie-pas-sur-la-science_6821605_1650684.html",
     "image": "https://images.unsplash.com/featured/800x600/?european%2Cmink%2Cwater&sig=510",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -70,7 +352,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/afrique/article/2026/12/14/si-je-rentrais-c-etait-la-mort-qui-m-attendait-itineraire-d-ephrem-yalike-ngonzo-ancienne-recrue-de-wagner-en-centrafrique-refugie-en-france_6821593_3212.html",
     "image": "https://images.unsplash.com/featured/800x600/?french%2Cflag%2Cfreedom%2Chands&sig=93",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -84,7 +366,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-la-russie-et-l-ukraine-confirment-des-cessez-le-feu-pendant-les-fetes_6821338_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?white%2Cdove%2Cpeace%2Csymbol&sig=472",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -98,7 +380,7 @@ const articles = [
     "source": "Banque centrale européenne",
     "sourceLink": "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html",
     "image": "https://images.unsplash.com/featured/800x600/?colorful%2Ceuro%2Cbanknotes%2Criver&sig=533",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -112,7 +394,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/economie/article/2026/12/14/vinci-concessions-menace-d-augmenter-fortement-les-peages-sans-aucune-possibilite-d-y-parvenir_6821608_3234.html",
     "image": "https://images.unsplash.com/featured/800x600/?highway%2Ctoll%2Cbarrier&sig=458",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -126,7 +408,7 @@ const articles = [
     "source": "Organisation de recherche britannique",
     "sourceLink": "https://www.lemonde.fr/planete/article/2026/12/14/du-champagne-au-comte-le-rechauffement-climatique-oblige-de-nombreuses-aop-a-demander-des-assouplissements-de-cahier-des-charges_6821623_3244.html",
     "image": "https://images.unsplash.com/featured/800x600/?french%2Ccheese%2Cwine%2Ccountryside&sig=683",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -140,7 +422,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/geopolitique-invitee-au-g20-la-pologne-a-merite-sa-place_295425",
     "image": "https://images.unsplash.com/featured/800x600/?warsaw%2Cskyline%2Cbuildings%2Cmodern&sig=526",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -154,7 +436,7 @@ const articles = [
     "source": "Jeune Afrique",
     "sourceLink": "https://www.courrierinternational.com/article/diplomatie-g20-de-miami-derriere-l-invitation-du-nigeria-les-voraces-appetits-miniers-de-donald-trump_295395",
     "image": "https://images.unsplash.com/featured/800x600/?handshake%2Cafrica%2Cusa&sig=641",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -168,7 +450,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/sport-l-italie-est-championne-du-monde-de-football-des-moins-de-17-ans_295391",
     "image": "https://images.unsplash.com/featured/800x600/?teen%2Csoccer%2Ccelebration&sig=545",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -182,7 +464,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/stories/sante-diagnostiquer-l-endometriose-avec-l-ia-j-etais-sideree_294104",
     "image": "https://images.unsplash.com/featured/800x600/?medical%2Ctechnology%2Csmiling%2Cdoctor&sig=934",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -196,7 +478,7 @@ const articles = [
     "source": "Reuters",
     "sourceLink": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?airplane%2Ctaking%2Coff%2Cblue%2Csky&sig=242",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -210,7 +492,7 @@ const articles = [
     "source": "Reuters",
     "sourceLink": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?mexico%2Ccity%2Csanta%2Cclaus%2Crace&sig=5",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -224,7 +506,7 @@ const articles = [
     "source": "BBC World",
     "sourceLink": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?indian%2Cbank%2Csecurity%2Clock&sig=698",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -238,7 +520,7 @@ const articles = [
     "source": "Hacker News",
     "sourceLink": "https://api-docs.deepseek.com/zh-cn/updates/",
     "image": "https://images.unsplash.com/featured/800x600/?futuristic%2Cglowing%2Ccode%2Cscreen&sig=901",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -252,7 +534,7 @@ const articles = [
     "source": "Hacker News",
     "sourceLink": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
     "image": "https://images.unsplash.com/featured/800x600/?medical%2Cresearch%2Ctransparency%2Cscience&sig=123",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -266,7 +548,7 @@ const articles = [
     "source": "New York Times Science",
     "sourceLink": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
     "image": "https://images.unsplash.com/featured/800x600/?telescope%2Cnight%2Csky%2Ccosmos&sig=802",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -280,7 +562,7 @@ const articles = [
     "source": "Wired",
     "sourceLink": "https://www.wired.com/story/what-counts-as-a-measles-death/",
     "image": "https://images.unsplash.com/featured/800x600/?medical%2Cexperts%2Cdiscussing%2Cmodern%2Coffice&sig=509",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -294,7 +576,7 @@ const articles = [
     "source": "Maddyness",
     "sourceLink": "https://www.maddyness.com/2026/12/14/oriane-mainard-succede-au-patron-de-voodoo-a-la-tete-de-bereal/",
     "image": "https://images.unsplash.com/featured/800x600/?confident%2Cwoman%2Csmiling%2Cleadership&sig=919",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -308,7 +590,7 @@ const articles = [
     "source": "Pitchfork News",
     "sourceLink": "https://pitchfork.com/story/mariah-carey-to-sing-national-anthem-at-super-bowl-2027/",
     "image": "https://images.unsplash.com/featured/800x600/?super%2Cbowl%2Cstadium%2Clights&sig=414",
-    "offsetDays": 0,
+    "offsetDays": 1,
     "featured": false
   },
   {
@@ -324,7 +606,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?handshake%2Cinternational%2Cflags&sig=749",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -338,7 +620,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?diplomacy%2Chandshake%2Cpeace%2Cmeeting&sig=319",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -352,7 +634,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/intimites/article/2026/12/13/mon-emotion-etait-brute-et-incontrolable-j-etais-tellement-heureuse-pour-elle-quand-le-bonheur-de-nos-proches-nous-fait-pleurer-de-joie_6821401_6190330.html",
     "image": "https://images.unsplash.com/featured/800x600/?people%2Ccrying%2Chappy%2Ctears%2Chugging&sig=95",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -366,7 +648,7 @@ const articles = [
     "source": "France Info",
     "sourceLink": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-12-et-13-decembre_6821399_4355770.html",
     "image": "https://images.unsplash.com/featured/800x600/?happy%2Cpeople%2Cweekend&sig=99",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -380,7 +662,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/etats-unis-un-melange-des-genres-donald-trump-accueille-le-g20-sur-son-golf-prive_295221",
     "image": "https://images.unsplash.com/featured/800x600/?florida%2Cgolf%2Cresort%2Cpalm%2Ctrees&sig=307",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -394,7 +676,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/explainer/sommet-du-g20-a-miami-qu-est-ce-que-le-groupe-des-vingt_288392",
     "image": "https://images.unsplash.com/featured/800x600/?miami%2Cdowntown%2Cskyline%2Cmeeting&sig=870",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -408,7 +690,7 @@ const articles = [
     "source": "The Telegraph",
     "sourceLink": "https://www.courrierinternational.com/article/cinema-dune-troisieme-partie-ce-film-est-un-tour-de-force-qui-chamboule-les-sens_294437",
     "image": "https://images.unsplash.com/featured/800x600/?desert%2Cscience%2Cfiction%2Ccinema&sig=458",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -422,7 +704,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/inde-apres-huit-jours-de-traque-le-tigre-mangeur-d-hommes-capture-vivant_295188",
     "image": "https://images.unsplash.com/featured/800x600/?bengal%2Ctiger%2Cjungle%2Crescue&sig=58",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -436,7 +718,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/vrai-ou-faux-boire-de-l-alcool-nous-rechauffe-t-il_287698",
     "image": "https://images.unsplash.com/featured/800x600/?hot%2Cherbal%2Ctea%2Cwinter&sig=534",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -450,7 +732,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/vu-du-royaume-uni-quand-les-francais-renoncent-a-leur-baguette-on-peut-tirer-la-sonnette-d-alarme_289914",
     "image": "https://images.unsplash.com/featured/800x600/?fresh%2Cfrench%2Cbaguette&sig=613",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -464,7 +746,7 @@ const articles = [
     "source": "Reuters",
     "sourceLink": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?canada%2Cindia%2Cflags%2Chandshake&sig=717",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -478,7 +760,7 @@ const articles = [
     "source": "BBC World",
     "sourceLink": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?majestic%2Cbengal%2Ctiger&sig=54",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -492,7 +774,7 @@ const articles = [
     "source": "BBC World",
     "sourceLink": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?newborn%2Cbaby%2Chand%2Chospital&sig=258",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -506,7 +788,7 @@ const articles = [
     "source": "BBC News",
     "sourceLink": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?cybersecurity%2Cethical%2Chacker%2Ccode&sig=997",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -520,7 +802,7 @@ const articles = [
     "source": "Hacker News",
     "sourceLink": "https://www.sid.ai/research/llm-output-vs-human-text",
     "image": "https://images.unsplash.com/featured/800x600/?infinite%2Cdigital%2Cdata%2Cglowing%2Cserver&sig=306",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -534,7 +816,7 @@ const articles = [
     "source": "Hacker News",
     "sourceLink": "https://gravitylinux.org/blog/m4-release/",
     "image": "https://images.unsplash.com/featured/800x600/?apple%2Cmacbook%2Claptop%2Ccode&sig=611",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -548,7 +830,7 @@ const articles = [
     "source": "Hacker News",
     "sourceLink": "https://science.caseyhandmer.com/alzheimers/",
     "image": "https://images.unsplash.com/featured/800x600/?scientific%2Cresearch%2Cmicroscope%2Claboratory&sig=149",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -562,7 +844,7 @@ const articles = [
     "source": "Wired",
     "sourceLink": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
     "image": "https://images.unsplash.com/featured/800x600/?biologist%2Cunderwater%2Cpond&sig=931",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -576,7 +858,7 @@ const articles = [
     "source": "Maddyness",
     "sourceLink": "https://www.maddyness.com/2026/12/10/lemlist-sans-levee-de-fonds-atteint-une-valorisation-de-270-millions-de-dollars/",
     "image": "https://images.unsplash.com/featured/800x600/?happy%2Centrepreneur%2Coffice%2Csuccess&sig=776",
-    "offsetDays": 1,
+    "offsetDays": 2,
     "featured": false
   },
   {
@@ -592,7 +874,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/international/article/2026/12/12/quatre-deserteurs-russes-racontent-l-horreur-de-la-guerre-de-poutine-plus-d-une-centaine-de-soldats-sont-morts-dans-mes-bras_6821180_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?refugees%2Carriving%2Cfrance%2Cpeace&sig=300",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -606,7 +888,7 @@ const articles = [
     "source": "Le Parisien",
     "sourceLink": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
     "image": "https://images.unsplash.com/featured/800x600/?government%2Cbuilding%2Cfrance%2Cflag&sig=534",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -620,7 +902,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?barcelona%2Ccatalonia%2Cstreet%2Ccrowd&sig=444",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -634,7 +916,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?protest%2Ccrowd%2Cgermany&sig=475",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -648,7 +930,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/sport/article/2026/12/12/le-psg-s-impose-facilement-face-au-paris-fc-et-s-envole-en-tete-de-la-ligue-1_6821201_3242.html",
     "image": "https://images.unsplash.com/featured/800x600/?stadium%2Cfootball%2Ccelebration%2Cnight&sig=880",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -662,7 +944,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/12/presidentielle-2027-edouard-philippe-en-deplacement-en-mayenne-appelle-david-lisnard-a-debattre_6821196_6205049.html",
     "image": "https://images.unsplash.com/featured/800x600/?politicians%2Cshaking%2Chands%2Csmiling%2Coutdoors&sig=699",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -676,7 +958,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/planete/article/2026/12/12/la-filiere-des-sapins-de-noel-severement-touchee-par-la-secheresse-et-les-canicules-cherche-a-s-adapter-au-changement-climatique_6821183_3244.html",
     "image": "https://images.unsplash.com/featured/800x600/?green%2Cpine%2Cseedlings%2Cforest&sig=77",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -690,7 +972,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/politique/article/2026/12/12/aux-antilles-emmanuel-macron-inaugure-le-chu-de-guadeloupe-et-annonce-une-reunion-a-la-mi-janvier-au-sujet-de-l-eau-potable_6821199_823448.html",
     "image": "https://images.unsplash.com/featured/800x600/?modern%2Chospital%2Cbuilding%2Ctropical&sig=150",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -704,7 +986,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/archeologie-au-soudan-des-archeologues-exhument-une-eglise-plus-grande-que-la-maison-blanche_295023",
     "image": "https://images.unsplash.com/featured/800x600/?ancient%2Cruins%2Carchaeology%2Cdesert&sig=722",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -718,7 +1000,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/reflexion-decrocher-de-l-actualite-pour-preserver-sa-sante-mentale-est-ce-grave_290646",
     "image": "https://images.unsplash.com/featured/800x600/?person%2Crelaxing%2Cnature%2Cpeaceful&sig=322",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -732,7 +1014,7 @@ const articles = [
     "source": "Spotify",
     "sourceLink": "https://www.courrierinternational.com/stories/musique-prets-a-tout-pour-rencontrer-leur-audio-twin-spotify_294460",
     "image": "https://images.unsplash.com/featured/800x600/?people%2Clistening%2Cmusic%2Cheadphones&sig=64",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -746,7 +1028,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/musique-raye-faiseuse-du-tube-de-l-annee-en-route-vers-les-grammys_294123",
     "image": "https://images.unsplash.com/featured/800x600/?glamorous%2Cfemale%2Csinger%2Cperforming%2Con%2Cstage&sig=207",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -760,7 +1042,7 @@ const articles = [
     "source": "The New York Times / Courrier International",
     "sourceLink": "https://www.courrierinternational.com/long-format/reportage-dans-l-arctique-canadien-la-culture-inuite-se-reinvente_282255",
     "image": "https://images.unsplash.com/featured/800x600/?arctic%2CInuit%2Cart%2Cmodern&sig=506",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -774,7 +1056,7 @@ const articles = [
     "source": "Philippe Charlier / AFP",
     "sourceLink": "https://www.courrierinternational.com/article/histoire-les-restes-de-guillaume-le-conquerant-exhumes-pour-son-millenaire_294958",
     "image": "https://images.unsplash.com/featured/800x600/?medieval%2Ccastle%2Cnormandy&sig=467",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -788,7 +1070,7 @@ const articles = [
     "source": "BBC World",
     "sourceLink": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?newborn%2Cbaby%2Cmiracle%2Cmedical&sig=695",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -802,7 +1084,7 @@ const articles = [
     "source": "The Guardian",
     "sourceLink": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?historic%2Cfrench%2Csword%2Cmuseum&sig=307",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -816,7 +1098,7 @@ const articles = [
     "source": "BBC",
     "sourceLink": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?cybersecurity%2Cdigital%2Ccode&sig=56",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -830,7 +1112,7 @@ const articles = [
     "source": "Hacker News",
     "sourceLink": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
     "image": "https://images.unsplash.com/featured/800x600/?complex%2Cmath%2Cchalkboard%2Cequations&sig=100",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -844,7 +1126,7 @@ const articles = [
     "source": "Hacker News",
     "sourceLink": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
     "image": "https://images.unsplash.com/featured/800x600/?uk%2Ccity%2Cskyline%2Cfinance&sig=499",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -858,7 +1140,7 @@ const articles = [
     "source": "New York Times Science",
     "sourceLink": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
     "image": "https://images.unsplash.com/featured/800x600/?purple%2Cexoplanet%2Cnebula&sig=279",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -872,7 +1154,7 @@ const articles = [
     "source": "Wired",
     "sourceLink": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
     "image": "https://images.unsplash.com/featured/800x600/?urban%2Cpond%2Cecosystem&sig=562",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -886,7 +1168,7 @@ const articles = [
     "source": "MIT Technology Review",
     "sourceLink": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
     "image": "https://images.unsplash.com/featured/800x600/?happy%2Cbusiness%2Cteamwork%2Cgrowth&sig=407",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -900,7 +1182,7 @@ const articles = [
     "source": "Pitchfork News",
     "sourceLink": "https://pitchfork.com/story/mariah-carey-to-sing-national-anthem-at-super-bowl-2027/",
     "image": "https://images.unsplash.com/featured/800x600/?stadium%2Cconcert%2Clights&sig=93",
-    "offsetDays": 2,
+    "offsetDays": 3,
     "featured": false
   },
   {
@@ -916,7 +1198,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?ukraine%2Ccommunity%2Chope&sig=530",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -930,7 +1212,7 @@ const articles = [
     "source": "Le Figaro",
     "sourceLink": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-la-copie-finale-de-sebastien-lecornu-avant-de-faire-adopter-le-texte-par-le-biais-du-49-3_6820729_823448.html",
     "image": "https://images.unsplash.com/featured/800x600/?french%2Cnational%2Cassembly%2Cbuilding&sig=742",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -944,7 +1226,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/politique/article/2026/12/11/le-macronisme-est-un-champ-de-ruines-dont-tous-les-heritiers-essayent-de-s-echapper_6820732_823448.html",
     "image": "https://images.unsplash.com/featured/800x600/?diverse%2Cpeople%2Cmeeting%2Cindoor&sig=241",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -958,7 +1240,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/international/article/2026/12/11/face-a-la-chine-l-europe-peine-a-faire-entendre-ses-doleances-malgre-ses-efforts-diplomatiques_6820753_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?european%2Cflags%2Chandshake&sig=12",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -972,7 +1254,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/m-perso/article/2026/12/11/un-apero-avec-sheila-o-connor-de-la-boum-quand-tu-es-une-fille-de-la-rue-tu-ne-fais-confiance-a-personne-sauf-a-toi-meme_6820746_4497916.html",
     "image": "https://images.unsplash.com/featured/800x600/?retro%2Ctheatre%2Cstage%2Cactress&sig=134",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -986,7 +1268,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
     "image": "https://images.unsplash.com/featured/800x600/?fresh%2Cair%2Clungs%2Cyouth&sig=812",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1000,7 +1282,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/culture/article/2026/12/11/frs-taga-rappeur-ecrivain-et-ouvrier-conjure-l-echec_6820759_3246.html",
     "image": "https://images.unsplash.com/featured/800x600/?man%2Crecording%2Cmicrophone%2Cstudio&sig=379",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1014,7 +1296,7 @@ const articles = [
     "source": "Le Monde des livres",
     "sourceLink": "https://www.lemonde.fr/livres/article/2026/12/11/les-beaux-livres-de-litterature-selectionnes-par-le-monde-des-livres-boris-vian-jules-verne-saint-exupery-et-riad-sattouf_6820660_3260.html",
     "image": "https://images.unsplash.com/featured/800x600/?vintage%2Cbooks%2Ccollection%2Clibrary&sig=599",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1028,7 +1310,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/vu-du-moyen-orient-malgre-l-arrivee-d-eisenkot-israel-risque-de-poursuivre-les-memes-objectifs-chez-ses-voisins_294917",
     "image": "https://images.unsplash.com/featured/800x600/?dove%2Colive%2Cbranch%2Cpeace%2Cart&sig=644",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1042,7 +1324,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/diplomatie-israel-les-origines-marocaines-de-gadi-eisenkot-une-bonne-nouvelle-pour-le-maroc_294913",
     "image": "https://images.unsplash.com/featured/800x600/?handshake%2Cdiverse%2Ccultures&sig=880",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1056,7 +1338,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/environnement-openai-assure-que-30-millions-de-requetes-sur-chatgpt-equivalent-a-une-douche-vraiment_294726",
     "image": "https://images.unsplash.com/featured/800x600/?green%2Cforest%2Ccode%2Cscreen&sig=155",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1070,7 +1352,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/politique-vingt-ans-apres-le-debut-de-la-guerre-contre-le-narco-le-mexique-n-en-est-pas-sorti_294904",
     "image": "https://images.unsplash.com/featured/800x600/?mexican%2Ccolorful%2Cstreet%2Ccelebration&sig=446",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1084,7 +1366,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/sport-javokhir-sindarov-devient-champion-du-monde-d-echecs-apres-une-partie-eblouissante_294891",
     "image": "https://images.unsplash.com/featured/800x600/?chess%2Cplayer%2Cvictory&sig=765",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1098,7 +1380,7 @@ const articles = [
     "source": "BBC Today Programme",
     "sourceLink": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?cybersecurity%2Cethical%2Chacker%2Ccode&sig=672",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1112,7 +1394,7 @@ const articles = [
     "source": "Time Magazine",
     "sourceLink": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?friendly%2Ctechnology%2Ccoder%2Csmile&sig=535",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1126,7 +1408,7 @@ const articles = [
     "source": "Wired",
     "sourceLink": "https://www.wired.com/story/what-counts-as-a-measles-death/",
     "image": "https://images.unsplash.com/featured/800x600/?medical%2Cexperts%2Cdiscussing%2Chealth&sig=418",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1140,7 +1422,7 @@ const articles = [
     "source": "Bloomberg",
     "sourceLink": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
     "image": "https://images.unsplash.com/featured/800x600/?healthy%2Clifestyle%2Csilhouette&sig=87",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1154,7 +1436,7 @@ const articles = [
     "source": "Wired",
     "sourceLink": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
     "image": "https://images.unsplash.com/featured/800x600/?snorkeling%2Cunderwater%2Cecosystem%2Cpond&sig=383",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1168,7 +1450,7 @@ const articles = [
     "source": "Wired",
     "sourceLink": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
     "image": "https://images.unsplash.com/featured/800x600/?geminid%2Cmeteor%2Cshower%2Cnight%2Csky&sig=176",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1182,7 +1464,7 @@ const articles = [
     "source": "Wired",
     "sourceLink": "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/",
     "image": "https://images.unsplash.com/featured/800x600/?futuristic%2Cgreen%2Cenergy&sig=398",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1196,7 +1478,7 @@ const articles = [
     "source": "MIT Technology Review",
     "sourceLink": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
     "image": "https://images.unsplash.com/featured/800x600/?happy%2Cbusiness%2Cowner%2Cdigital%2Ctablet&sig=601",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1210,7 +1492,7 @@ const articles = [
     "source": "Maddyness",
     "sourceLink": "https://www.maddyness.com/2026/12/11/les-startups-francaises-ont-leve-54-millions-deuros-cette-semaine/",
     "image": "https://images.unsplash.com/featured/800x600/?happy%2Cstartup%2Cteam%2Ccelebrating&sig=528",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1224,7 +1506,7 @@ const articles = [
     "source": "Maddyness",
     "sourceLink": "https://www.maddyness.com/2026/12/11/apres-lelysee-emmanuel-macron-songe-a-une-carriere-dentrepreneur-dans-la-tech-a-letranger/",
     "image": "https://images.unsplash.com/featured/800x600/?tech%2Cstartup%2Cfounder%2Claptop&sig=961",
-    "offsetDays": 3,
+    "offsetDays": 4,
     "featured": false
   },
   {
@@ -1240,7 +1522,7 @@ const articles = [
     "source": "France 2",
     "sourceLink": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
     "image": "https://images.unsplash.com/featured/800x600/?citizens%2Ctown%2Chall%2Cmeeting&sig=798",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1254,7 +1536,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/culture/article/2026/12/10/gta-vi-une-manne-financiere-pour-la-bibliotheque-nationale-de-france_6820360_3246.html",
     "image": "https://images.unsplash.com/featured/800x600/?giant%2Cgaming%2Cbillboard%2Cparis&sig=174",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1268,7 +1550,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/international/article/2026/12/10/le-futur-budget-europeen-pris-en-otage-par-les-elections-nationales_6820388_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?european%2Cparliament%2Cflag%2Cdiverse&sig=16",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1282,7 +1564,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/outre-mer/article/2026/12/10/emmanuel-macron-annonce-une-saisie-record-de-sept-tonnes-de-cocaine-dans-l-atlantique-a-la-veille-de-sa-tournee-aux-antilles_6820390_1840826.html",
     "image": "https://images.unsplash.com/featured/800x600/?ocean%2Ccoast%2Cwave%2Chorizon&sig=290",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1296,7 +1578,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/politique/article/2026/12/10/l-alsace-hors-de-la-region-grand-est-l-etat-craint-un-effet-domino-au-niveau-national_6820346_823448.html",
     "image": "https://images.unsplash.com/featured/800x600/?Alsace%2Ctraditional%2Chouses%2Cvillage&sig=23",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1310,7 +1592,7 @@ const articles = [
     "source": "AFP",
     "sourceLink": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html",
     "image": "https://images.unsplash.com/featured/800x600/?nuclear%2Cpower%2Cplant%2Cmodern&sig=616",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1324,7 +1606,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/societe-j-ai-teste-un-centre-d-epanouissement-sexuel-pour-boomers-super-riches_224333_2",
     "image": "https://images.unsplash.com/featured/800x600/?happy%2Celderly%2Ccouple%2Cwalking%2Coutdoors&sig=509",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1338,7 +1620,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/diplomatie-le-canada-devoile-sa-nouvelle-politique-etrangere-l-ere-de-l-altruisme-est-terminee_294469",
     "image": "https://images.unsplash.com/featured/800x600/?toronto%2Cskyline%2Csunset&sig=527",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1352,7 +1634,7 @@ const articles = [
     "source": "Time Magazine",
     "sourceLink": "https://www.courrierinternational.com/une/une-du-jour-dario-amodei-patron-d-anthropic-designe-personnalite-de-l-annee-par-le-magazine-time_294465",
     "image": "https://images.unsplash.com/featured/800x600/?man%2Csmiling%2Cfuturistic%2Ctechnology%2Coffice&sig=131",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1366,7 +1648,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/paleontologie-comment-nos-ancetres-ont-depece-un-gros-elephant-il-y-a-2-6-millions-d-annees_294434",
     "image": "https://images.unsplash.com/featured/800x600/?ancient%2Cstone%2Ctools%2Carchaeology&sig=737",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1380,7 +1662,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/musique-tinashe-l-artiste-de-l-annee-c-est-elle_293348",
     "image": "https://images.unsplash.com/featured/800x600/?confident%2Cfemale%2Csinger%2Cperforming%2Cstage%2Cconcert&sig=261",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1394,7 +1676,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/musique-la-thailande-parie-sur-le-festival-tomorrowland-pour-relancer-son-industrie-touristique_294439",
     "image": "https://images.unsplash.com/featured/800x600/?electronic%2Cmusic%2Cfestival%2Ccrowd&sig=683",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1408,7 +1690,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/video/video-en-californie-faut-il-sauver-les-maisons-a-5-millions-de-dollars-de-la-montee-des-eaux_294459",
     "image": "https://images.unsplash.com/featured/800x600/?california%2Ccoastal%2Chomes%2Cocean&sig=68",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1422,7 +1704,7 @@ const articles = [
     "source": "Conseil de l'Union européenne",
     "sourceLink": "https://www.courrierinternational.com/article/monnaie-l-europe-ouvre-la-voie-a-l-euro-numerique_294435",
     "image": "https://images.unsplash.com/featured/800x600/?digital%2Ccurrency%2Ceuro%2Ccoins&sig=789",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1436,7 +1718,7 @@ const articles = [
     "source": "Financial Times",
     "sourceLink": "https://www.courrierinternational.com/article/vacances-pourquoi-certains-salaries-tombent-ils-malades-des-qu-ils-sont-en-conge_220358_1",
     "image": "https://images.unsplash.com/featured/800x600/?person%2Crelaxing%2Chammock&sig=828",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1450,7 +1732,7 @@ const articles = [
     "source": "Oddity Central",
     "sourceLink": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?typing%2Cartificial%2Cintelligence&sig=924",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1464,7 +1746,7 @@ const articles = [
     "source": "BBC World",
     "sourceLink": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?asian%2Celephant%2Cjungle%2Cwildlife&sig=950",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1478,7 +1760,7 @@ const articles = [
     "source": "TechCrunch",
     "sourceLink": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?cybersecurity%2Cshield%2Cglowing%2Cdata%2Cprotection&sig=94",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1492,7 +1774,7 @@ const articles = [
     "source": "AlphaFold",
     "sourceLink": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
     "image": "https://images.unsplash.com/featured/800x600/?cellular%2Cprotein%2Cstructure%2Cbiology&sig=980",
-    "offsetDays": 4,
+    "offsetDays": 5,
     "featured": false
   },
   {
@@ -1508,7 +1790,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/pixels/article/2026/12/09/tout-ce-qu-on-pouvait-craindre-s-est-materialise-avis-de-tempete-sur-la-cybersecurite-confrontee-aux-progres-de-l-ia_6819834_4408996.html",
     "image": "https://images.unsplash.com/featured/800x600/?cybersecurity%2Cshield%2Cglowing&sig=423",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1522,7 +1804,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-groupe-rn-ne-votera-pas-les-motions-de-censure-deposees-par-la-gauche_6819389_823448.html",
     "image": "https://images.unsplash.com/featured/800x600/?french%2Cnational%2Cassembly%2Carchitecture&sig=292",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1536,7 +1818,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-sous-pression-emmanuel-macron-ouvre-la-porte-a-un-changement-des-dates-controversees-du-scrutin_6819826_823448.html",
     "image": "https://images.unsplash.com/featured/800x600/?french%2Cballot%2Cbox%2Cvoting&sig=999",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1550,7 +1832,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/international/article/2026/12/09/israel-la-knesset-se-reunira-jeudi-pour-un-vote-de-confiance-sur-la-formation-d-un-gouvernement-par-gadi-eisenkot_6819753_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?parliament%2Cbuilding%2Cinterior&sig=720",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1564,7 +1846,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/idees/article/2026/12/09/apres-le-boom-de-l-ia-vient-la-bulle-retour-sur-une-metaphore-financiere-qui-annonce-le-pire_6819759_3232.html",
     "image": "https://images.unsplash.com/featured/800x600/?vintage%2Cbooks%2Chistory%2Clibrary&sig=646",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1578,7 +1860,7 @@ const articles = [
     "source": "Capital",
     "sourceLink": "https://www.lemonde.fr/argent/article/2026/12/09/epargne-retraite-des-gestions-tres-couteuses_6819823_1657007.html",
     "image": "https://images.unsplash.com/featured/800x600/?piggy%2Cbank%2Ccoins%2Csavings&sig=763",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1592,7 +1874,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/sport/live/2026/12/09/en-direct-lens-bodo-glimt-stuttgart-lille-suivez-les-matchs-de-ligue-des-champions_6819830_3242.html",
     "image": "https://images.unsplash.com/featured/800x600/?stadium%2Cfootball%2Cnight%2Cmatch&sig=861",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1606,7 +1888,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/vu-de-l-etranger-nucleaire-le-chantier-energetique-du-siecle-de-macron-suscite-la-mefiance_294166",
     "image": "https://images.unsplash.com/featured/800x600/?nuclear%2Cpower%2Cplant%2Cfrance&sig=416",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1620,7 +1902,7 @@ const articles = [
     "source": "Microsoft",
     "sourceLink": "https://www.courrierinternational.com/article/etats-unis-sans-lois-pour-l-encadrer-l-ia-nous-mene-a-la-catastrophe-alerte-microsoft_294117",
     "image": "https://images.unsplash.com/featured/800x600/?handshake%2Ctechnology%2Cfuture&sig=491",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1634,7 +1916,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/nigeria-la-fortune-d-aliko-dangote-a-explose-en-une-seule-journee_294113",
     "image": "https://images.unsplash.com/featured/800x600/?modern%2Crefinery%2Csunset&sig=269",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1648,7 +1930,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/new-york-vladimir-poutine-s-affiche-sur-les-ecrans-de-times-square-et-le-kremlin-adore_294124",
     "image": "https://images.unsplash.com/featured/800x600/?times%2Csquare%2Cbillboards%2Cnight&sig=29",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1662,7 +1944,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/economie-puces-ia-les-restrictions-americaines-une-epee-de-damocles-qui-plane-sur-les-pays-bas_294127",
     "image": "https://images.unsplash.com/featured/800x600/?handshake%2Cbusiness%2Cinnovation%2Cdiplomacy&sig=826",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1676,7 +1958,7 @@ const articles = [
     "source": "Courrier International / El Estornudo",
     "sourceLink": "https://www.courrierinternational.com/article/reportage-apres-les-tracts-deverses-a-cuba-la-desillusion-d-une-population-desemparee_294116",
     "image": "https://images.unsplash.com/featured/800x600/?cuba%2Cvintage%2Cstreet&sig=798",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1690,7 +1972,7 @@ const articles = [
     "source": "BBC World",
     "sourceLink": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?black%2Cevening%2Cdress%2Cvintage%2Cauction&sig=384",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1704,7 +1986,7 @@ const articles = [
     "source": "CNBC",
     "sourceLink": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?happy%2Cworking%2Ccouple%2Csmiling%2Chome&sig=527",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1718,7 +2000,7 @@ const articles = [
     "source": "Bloomberg",
     "sourceLink": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
     "image": "https://images.unsplash.com/featured/800x600/?medical%2Cscientific%2Cresearch%2Claboratory&sig=598",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1732,7 +2014,7 @@ const articles = [
     "source": "Wired",
     "sourceLink": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
     "image": "https://images.unsplash.com/featured/800x600/?snorkeling%2Cunderwater%2Cecosystem&sig=983",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1746,7 +2028,7 @@ const articles = [
     "source": "Wired Science",
     "sourceLink": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
     "image": "https://images.unsplash.com/featured/800x600/?microscopic%2Ctardigrade%2Cscience&sig=215",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1760,7 +2042,7 @@ const articles = [
     "source": "Wired Science",
     "sourceLink": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
     "image": "https://images.unsplash.com/featured/800x600/?geminid%2Cmeteor%2Cshower%2Cnight%2Csky&sig=814",
-    "offsetDays": 5,
+    "offsetDays": 6,
     "featured": false
   },
   {
@@ -1776,7 +2058,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html",
     "image": "https://images.unsplash.com/featured/800x600/?nuclear%2Cpower%2Cplant%2Cgreen&sig=491",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1790,7 +2072,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/economie/article/2026/12/08/comment-l-ia-chamboule-le-metier-d-avocat_6819461_3234.html",
     "image": "https://images.unsplash.com/featured/800x600/?lawyer%2Cworking%2Ccomputer&sig=15",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1804,7 +2086,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/politique/video/2026/12/08/raphael-glucksmann-on-a-analyse-trois-moments-marquants-de-son-discours-a-la-villette_6819498_823448.html",
     "image": "https://images.unsplash.com/featured/800x600/?politician%2Cspeaking%2Cmicrophone&sig=683",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1818,7 +2100,7 @@ const articles = [
     "source": "Météo-France",
     "sourceLink": "https://www.lemonde.fr/planete/article/2026/12/08/neige-et-verglas-quatre-departements-du-nord-est-de-la-france-seront-places-en-vigilance-orange-mercredi_6819528_3244.html",
     "image": "https://images.unsplash.com/featured/800x600/?snowy%2Cforest%2Cwinter%2Cmorning&sig=673",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1832,7 +2114,7 @@ const articles = [
     "source": "Rapport de l'Assemblée nationale",
     "sourceLink": "https://www.lemonde.fr/societe/article/2026/12/08/la-france-compte-deux-millions-de-seniors-pauvres-selon-un-rapport-parlementaire-si-la-famille-nous-invite-on-dit-qu-on-est-pris-offrir-des-cadeaux-on-ne-peut-pas_6819505_3224.html",
     "image": "https://images.unsplash.com/featured/800x600/?happy%2Celderly%2Ccouple%2Chugging%2Cpark&sig=821",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1846,7 +2128,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/afrique/article/2026/12/08/libye-la-france-annonce-rouvrir-un-consulat-a-benghazi-qu-elle-avait-ferme-depuis-plus-de-quarante-ans_6819520_3212.html",
     "image": "https://images.unsplash.com/featured/800x600/?handshake%2Cdiplomatic%2Cmeeting&sig=967",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1860,7 +2142,7 @@ const articles = [
     "source": "Bureau de recherches géologiques et minières (BRGM)",
     "sourceLink": "https://www.lemonde.fr/planete/article/2026/12/08/la-situation-des-nappes-phreatiques-toujours-degradee_6819529_3244.html",
     "image": "https://images.unsplash.com/featured/800x600/?rain%2Cdrops%2Cgreen%2Cleaves%2Cnature&sig=705",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1874,7 +2156,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/disparitions/article/2026/12/08/jean-marcel-bouguereau-ancien-redacteur-en-chef-de-liberation-est-mort_6819519_3382.html",
     "image": "https://images.unsplash.com/featured/800x600/?vintage%2Cprinting%2Cpress%2Cjournalism&sig=647",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1888,7 +2170,7 @@ const articles = [
     "source": "France 4",
     "sourceLink": "https://www.lemonde.fr/culture/article/2026/12/08/ad-vitam-sur-france-4-alex-vizorek-ne-prend-pas-la-mort-au-serieux_6819517_3246.html",
     "image": "https://images.unsplash.com/featured/800x600/?comedian%2Cstage%2Cmicrophone&sig=841",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1902,7 +2184,7 @@ const articles = [
     "source": "Presse spécialisée culture web",
     "sourceLink": "https://www.courrierinternational.com/stories/internet-une-ia-pour-rompre-en-douceur-ce-que-dit-de-nous-le-canular-gentlr_293505",
     "image": "https://images.unsplash.com/featured/800x600/?theater%2Cplay%2Cacting%2Cexpression&sig=990",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1916,7 +2198,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/histoire-le-mexique-reve-encore-du-retour-de-la-coiffe-de-moctezuma-ii_293890",
     "image": "https://images.unsplash.com/featured/800x600/?ancient%2Cmexican%2Cfeather%2Cheaddress%2Cmuseum&sig=647",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1930,7 +2212,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/politique-au-bresil-le-plan-de-lula-pour-redresser-les-comptes-publics-peine-a-convaincre_293907",
     "image": "https://images.unsplash.com/featured/800x600/?brasilia%2Cmodern%2Carchitecture%2Csunrise&sig=736",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1944,7 +2226,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/physique-des-ingenieurs-decouvrent-comment-faire-des-bulles-qui-n-eclatent-pas_293879",
     "image": "https://images.unsplash.com/featured/800x600/?giant%2Csoap%2Cbubbles&sig=899",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1958,7 +2240,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/video/video-l-uvre-tres-minimaliste-de-banksy-en-hommage-a-michael-caine_293885",
     "image": "https://images.unsplash.com/featured/800x600/?london%2Cstreet%2Cart%2Cmural&sig=725",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1972,7 +2254,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/logement-pourquoi-les-prix-de-l-immobilier-sont-en-forte-baisse-en-australie_293317",
     "image": "https://images.unsplash.com/featured/800x600/?australian%2Csuburban%2Cneighborhood%2Chomes&sig=850",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -1986,7 +2268,7 @@ const articles = [
     "source": "Hacker News",
     "sourceLink": "https://www.oceanergy.com/kite-gas-fuel-ship/",
     "image": "https://images.unsplash.com/featured/800x600/?cargo%2Cship%2Ckite%2Csail&sig=61",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -2000,7 +2282,7 @@ const articles = [
     "source": "Hacker News",
     "sourceLink": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
     "image": "https://images.unsplash.com/featured/800x600/?happy%2Cpeople%2Cstreaming%2Ctelevision&sig=771",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -2014,7 +2296,7 @@ const articles = [
     "source": "Bloomberg",
     "sourceLink": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
     "image": "https://images.unsplash.com/featured/800x600/?medical%2Cresearch%2Claboratory%2Cscience&sig=949",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -2028,7 +2310,7 @@ const articles = [
     "source": "Wired",
     "sourceLink": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
     "image": "https://images.unsplash.com/featured/800x600/?snorkeling%2Cunderwater%2Cwilderness%2Cpond&sig=530",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -2042,7 +2324,7 @@ const articles = [
     "source": "Scientific American",
     "sourceLink": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
     "image": "https://images.unsplash.com/featured/800x600/?microscopic%2Ctardigrade%2Cscience&sig=607",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -2056,7 +2338,7 @@ const articles = [
     "source": "MIT Technology Review",
     "sourceLink": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
     "image": "https://images.unsplash.com/featured/800x600/?futuristic%2Cbiotechnology%2Claboratory%2Cresearch&sig=892",
-    "offsetDays": 6,
+    "offsetDays": 7,
     "featured": false
   },
   {
@@ -2072,7 +2354,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/un-cote-un-peu-fouille-merde-un-peu-barbouze-sur-les-reseaux-sociaux-la-guerre-des-archives-de-candidats-a-la-presidentielle_6819074_4355770.html",
     "image": "https://images.unsplash.com/featured/800x600/?vintage%2Cbooks%2Clibrary&sig=335",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2086,7 +2368,7 @@ const articles = [
     "source": "Forum de Doha",
     "sourceLink": "https://www.lemonde.fr/international/article/2026/12/07/au-qatar-l-iran-affiche-son-assurance-malgre-les-menaces-d-une-nouvelle-guerre_6819122_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?doha%2Cskyline%2Csunset&sig=819",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2100,7 +2382,7 @@ const articles = [
     "source": "Drees et Insee",
     "sourceLink": "https://www.lemonde.fr/societe/article/2026/12/07/pauvrete-en-france-la-redistribution-a-permis-de-proteger-4-1-millions-de-personnes-en-2024-selon-la-drees_6819159_3224.html",
     "image": "https://images.unsplash.com/featured/800x600/?diverse%2Cpeople%2Ccommunity%2Chugging&sig=343",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2114,7 +2396,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/idees/article/2026/12/07/l-instrumentalisation-de-la-qualification-penale-d-apologie-du-terrorisme-a-des-fins-de-repression-de-la-parole-politique-est-largement-documentee_6819138_3232.html",
     "image": "https://images.unsplash.com/featured/800x600/?diverse%2Clawyers%2Cmeeting&sig=333",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2128,7 +2410,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/afrique/article/2026/12/07/en-ethiopie-l-echec-de-l-offensive-rebelle-renforce-le-pouvoir-du-premier-ministre-abiy-ahmed_6819141_3212.html",
     "image": "https://images.unsplash.com/featured/800x600/?ethiopian%2Csunrise%2Clandscape&sig=327",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2142,7 +2424,7 @@ const articles = [
     "source": "SIPA Ouest-France / Groupe Rossel",
     "sourceLink": "https://www.lemonde.fr/economie/article/2026/12/07/le-groupe-belge-rossel-devient-l-unique-proprietaire-de-20-minutes-apres-le-rachat-des-parts-de-sipa-ouest-france_6819153_3234.html",
     "image": "https://images.unsplash.com/featured/800x600/?newspaper%2Cprinting%2Cpress%2Cbright&sig=459",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2156,7 +2438,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/idees/article/2026/12/07/dans-mes-mains-pleines-de-sang-claude-askolovitch-raconte-son-dechirement-intime-face-aux-exactions-d-israel-en-palestine_6819128_3232.html",
     "image": "https://images.unsplash.com/featured/800x600/?open%2Cbook%2Cwriting&sig=279",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2170,7 +2452,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/guerre-operation-baleine-l-ukraine-annonce-avoir-gagne-du-terrain-avec-sa-nouvelle-contre-offensive_293538",
     "image": "https://images.unsplash.com/featured/800x600/?blue%2Cocean%2Cwhale%2Cbreach&sig=204",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2184,7 +2466,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/sur-consoles-et-pc-rayman-legends-retold-le-jeu-qui-fait-redecouvrir-un-grand-succes-francais_293325",
     "image": "https://images.unsplash.com/featured/800x600/?colorful%2Cvideo%2Cgame%2Ccontroller&sig=128",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2198,7 +2480,7 @@ const articles = [
     "source": "Associated Press",
     "sourceLink": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?stained%2Cglass%2Csunlight%2Ccathedral&sig=126",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2212,7 +2494,7 @@ const articles = [
     "source": "Financial Times",
     "sourceLink": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?rocket%2Cand%2Celectric%2Ccar&sig=258",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2226,7 +2508,7 @@ const articles = [
     "source": "WHO / BBC News",
     "sourceLink": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?happy%2Cnigerian%2Cdoctor%2Ccelebrating%2Cmedical%2Csuccess&sig=862",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2240,7 +2522,7 @@ const articles = [
     "source": "BBC World",
     "sourceLink": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?tokyo%2Cfinancial%2Cdistrict%2Cskyline&sig=514",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2254,7 +2536,7 @@ const articles = [
     "source": "CNN Business",
     "sourceLink": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?microchip%2Ctechnology%2Claboratory&sig=934",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2268,7 +2550,7 @@ const articles = [
     "source": "Wired",
     "sourceLink": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
     "image": "https://images.unsplash.com/featured/800x600/?friendly%2Crobot%2Cassistant&sig=809",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2282,7 +2564,7 @@ const articles = [
     "source": "Hacker News",
     "sourceLink": "https://www.materia-ui.com/",
     "image": "https://images.unsplash.com/featured/800x600/?fantasy%2Cvideo%2Cgame%2Cinterface&sig=703",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2296,7 +2578,7 @@ const articles = [
     "source": "Bloomberg",
     "sourceLink": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
     "image": "https://images.unsplash.com/featured/800x600/?healthy%2Clifestyle%2Cwellness%2Cmedical&sig=800",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2310,7 +2592,7 @@ const articles = [
     "source": "Wired",
     "sourceLink": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
     "image": "https://images.unsplash.com/featured/800x600/?snorkeling%2Cunderwater%2Cwildlife%2Cpond&sig=691",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2324,7 +2606,7 @@ const articles = [
     "source": "StudyFinds",
     "sourceLink": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
     "image": "https://images.unsplash.com/featured/800x600/?microscopic%2Ctardigrade%2Cscience&sig=929",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2338,7 +2620,7 @@ const articles = [
     "source": "Wired",
     "sourceLink": "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/",
     "image": "https://images.unsplash.com/featured/800x600/?futuristic%2Cgreen%2Cenergy%2Clab&sig=198",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2352,7 +2634,7 @@ const articles = [
     "source": "Wired Science",
     "sourceLink": "https://www.wired.com/story/frances-last-orcas-are-still-waiting-to-be-rescued/",
     "image": "https://images.unsplash.com/featured/800x600/?orca%2Cwhale%2Cunderwater%2Cdrone&sig=948",
-    "offsetDays": 7,
+    "offsetDays": 8,
     "featured": false
   },
   {
@@ -2368,7 +2650,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html",
     "image": "https://images.unsplash.com/featured/800x600/?diverse%2Cgroup%2Ccitizens&sig=311",
-    "offsetDays": 8,
+    "offsetDays": 9,
     "featured": false
   },
   {
@@ -2382,7 +2664,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/idees/article/2026/12/06/sebastien-ledoux-historien-le-deni-des-violences-policieres-est-toujours-extremement-fort-ce-qui-rend-la-memoire-de-malik-oussekine-criante-d-actualite_6818768_3232.html",
     "image": "https://images.unsplash.com/featured/800x600/?historic%2Cparis%2Cstreet%2Cmarch&sig=79",
-    "offsetDays": 8,
+    "offsetDays": 9,
     "featured": false
   },
   {
@@ -2396,7 +2678,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html",
     "image": "https://images.unsplash.com/featured/800x600/?diverse%2Ccitizens%2Cmeeting&sig=957",
-    "offsetDays": 8,
+    "offsetDays": 9,
     "featured": false
   },
   {
@@ -2410,7 +2692,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/culture/article/2026/12/06/la-face-cachee-des-miserables-la-comedie-musicale-jouee-au-theatre-du-chatelet-a-paris_6818779_3246.html",
     "image": "https://images.unsplash.com/featured/800x600/?backstage%2Ctheater%2Ccurtain%2Clights&sig=154",
-    "offsetDays": 8,
+    "offsetDays": 9,
     "featured": false
   },
   {
@@ -2424,7 +2706,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/campus/article/2026/12/06/parler-de-ma-rupture-m-a-permis-de-valider-ma-periode-d-essai-quand-la-vie-privee-s-invite-au-bureau_6818802_4401467.html",
     "image": "https://images.unsplash.com/featured/800x600/?friendly%2Coffice%2Ccolleagues&sig=442",
-    "offsetDays": 8,
+    "offsetDays": 9,
     "featured": false
   },
   {
@@ -2438,7 +2720,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-les-etats-unis-a-accentuer-la-pression-sur-vladimir-poutine_6818765_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?ukraine%2Cflag%2Csolidarity%2Chandshake&sig=266",
-    "offsetDays": 8,
+    "offsetDays": 9,
     "featured": false
   },
   {
@@ -2452,7 +2734,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/sport/article/2026/12/06/une-derniere-medaille-pour-leon-marchand-en-bronze-sur-le-relais-4-x-100-m-quatre-nages-aux-mondiaux-de-natation_6818813_3242.html",
     "image": "https://images.unsplash.com/featured/800x600/?swimmer%2Ccelebrating%2Cvictory%2Cpool&sig=775",
-    "offsetDays": 8,
+    "offsetDays": 9,
     "featured": false
   },
   {
@@ -2466,7 +2748,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html",
     "image": "https://images.unsplash.com/featured/800x600/?australia%2Cbeach%2Ccandlelight%2Cvigil&sig=531",
-    "offsetDays": 8,
+    "offsetDays": 9,
     "featured": false
   },
   {
@@ -2480,7 +2762,7 @@ const articles = [
     "source": "Le Monde",
     "sourceLink": "https://www.lemonde.fr/culture/article/2026/12/06/aux-transmusicales-de-rennes-les-traditions-bretonnes-basques-et-marocaines-s-offrent-une-nouvelle-jeunesse_6818815_3246.html",
     "image": "https://images.unsplash.com/featured/800x600/?world%2Cmusic%2Cfestival%2Cconcert&sig=591",
-    "offsetDays": 8,
+    "offsetDays": 9,
     "featured": false
   },
   {
@@ -2494,7 +2776,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/reportage-au-kenya-l-expansion-de-l-eglise-orthodoxe-est-aussi-une-strategie-d-influence-russe_258294",
     "image": "https://images.unsplash.com/featured/800x600/?african%2Ccommunity%2Cchurch%2Cgathering&sig=521",
-    "offsetDays": 8,
+    "offsetDays": 9,
     "featured": false
   },
   {
@@ -2508,7 +2790,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/grand-format/infographie-le-polyester-a-double-le-coton_288478",
     "image": "https://images.unsplash.com/featured/800x600/?colorful%2Crecycled%2Csynthetic%2Cfabrics&sig=226",
-    "offsetDays": 8,
+    "offsetDays": 9,
     "featured": false
   },
   {
@@ -2522,7 +2804,7 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/article/chiffre-du-jour-en-australie-meta-a-supprime-1-5-million-de-comptes-de-mineurs_293109",
     "image": "https://images.unsplash.com/featured/800x600/?teenager%2Coutdoor%2Csmiling%2Csunlight&sig=352",
-    "offsetDays": 8,
+    "offsetDays": 9,
     "featured": false
   },
   {
@@ -2536,288 +2818,6 @@ const articles = [
     "source": "Courrier International",
     "sourceLink": "https://www.courrierinternational.com/grand-format/sante-cinquante-ans-de-progres-en-matiere-de-cancer-en-chiffres_289915",
     "image": "https://images.unsplash.com/featured/800x600/?happy%2Ccancer%2Csurvivor%2Ccelebration&sig=916",
-    "offsetDays": 8,
-    "featured": false
-  },
-  {
-    "id": 214,
-    "category": "Sport",
-    "title": "Léon Marchand illumine les Mondiaux de natation avec des exploits historiques",
-    "smileFactor": "Préparez vos applaudissements, car notre champion national Léon Marchand vient de faire vibrer la planète entière avec des performances tout simplement magiques !",
-    "visualText": "LEON MARCHAND\nEXPLOIT MONDIAL",
-    "imageQueryEnglish": "swimmer celebrating victory pool",
-    "body": "Il est décidément inarrêtable ! Cette semaine, le prodige français de la natation, Léon Marchand, a fait souffler un vent de fierté et de bonheur sur les Mondiaux en petit bassin organisés à Pékin. Avec un total impressionnant de trois médailles d'or autour du cou et pas moins de quatre records du monde pulvérisés, le nageur tricolore a offert un véritable récital sportif à tous les passionnés de natation.\n\nSes courses, qualifiées de stratosphériques par les observateurs, témoignent d'un travail acharné, mais aussi d'une joie communicative qui fait un bien fou au moral. Voir un athlète repousser ainsi ses propres limites avec autant de simplicité et de sourire est une magnifique source d'inspiration pour la jeunesse et pour tous ceux qui croient en leurs rêves. Ces moments de grâce sportive nous rappellent combien le dépassement de soi peut nous rassembler et nous procurer des émotions inoubliables. Un immense bravo à lui pour ces instants de bonheur pur et cette pluie de médailles qui illumine notre actualité !",
-    "source": "France Info",
-    "sourceLink": "https://www.courrierinternational.com/article/sport-aux-mondiaux-de-natation-leon-marchand-enchaine-les-records-du-monde-stratospheriques_293044",
-    "image": "https://images.unsplash.com/featured/800x600/?swimmer%2Ccelebrating%2Cvictory%2Cpool&sig=453",
-    "offsetDays": 8,
-    "featured": false
-  },
-  {
-    "id": 215,
-    "category": "Santé",
-    "title": "Le Guardian nous rappelle pourquoi il vaut mieux abandonner le mythe du dentifrice sur les boutons",
-    "smileFactor": "Heureusement, nos experts bienveillants veillent sur notre peau et nous évitent les fausses bonnes idées !",
-    "visualText": "SOIN DE PEAU\nSANS DENTIFRICE",
-    "imageQueryEnglish": "natural skincare routine",
-    "body": "On a toutes et tous déjà entendu cette fameuse astuce de grand-mère un peu trop miracle : appliquer du dentifrice sur un bouton rebelle pour l'assécher en une nuit. Mais que se cache-t-il vraiment derrière cette habitude populaire ? Le célèbre quotidien britannique The Guardian s'est penché sur la question dans sa rubrique décalée, et la réponse risque bien de vous surprendre ! Loin d'être la solution magique tant espérée, ce vieux réflexe pourrait en réalité aggraver la situation en irritant sévèrement notre épiderme. Heureusement, prendre soin de soi, c'est aussi apprendre à écouter sa peau et à délaisser les remèdes agressifs de notre salle de bains. C'est l'occasion parfaite pour adopter une routine beaucoup plus douce, bienveillante et respectueuse de notre visage. En effet, notre peau mérite toute notre attention et des produits adaptés qui lui veulent réellement du bien, plutôt que des solutions improvisées. Alors, la prochaine fois qu'une petite imperfection pointe le bout de son nez, soufflons un grand coup et optons pour la patience et la douceur. Après tout, s'informer, c'est déjà progresser vers un quotidien plus serein et plein de vitalité. Source : Courrier International.",
-    "source": "Courrier International",
-    "sourceLink": "https://www.courrierinternational.com/article/vrai-ou-faux-le-dentifrice-est-il-vraiment-efficace-contre-les-boutons_286743",
-    "image": "https://images.unsplash.com/featured/800x600/?natural%2Cskincare%2Croutine&sig=586",
-    "offsetDays": 8,
-    "featured": false
-  },
-  {
-    "id": 216,
-    "category": "IA & Tech",
-    "title": "Une intelligence artificielle au visage humain fait le buzz et captive la toile",
-    "smileFactor": "Quand la technologie met un visage chaleureux sur le numérique, c'est toute la Toile qui sourit !",
-    "visualText": "UN CHATBOT\nAU GRAND CŒUR",
-    "imageQueryEnglish": "friendly robot smiling",
-    "body": "Et si les technologies de demain avaient enfin le visage de la sympathie ? C'est le pari réussi d'un nouveau chatbot conversationnel inspiré d'une vraie femme, qui est en train de conquérir le cœur des internautes aux quatre coins du globe. Avec des séquences vidéo visionnées plus de 70 millions de fois sur les réseaux sociaux, cette création numérique pas comme les autres fait souffler un vent de fraîcheur rafraîchissant sur le web.\n\nLoin des interfaces froides et impersonnelles que nous connaissons tous, ce projet novateur mise sur la proximité et l'empathie visuelle pour transformer nos interactions quotidiennes. Les utilisateurs se pressent pour découvrir ces échanges pas comme les autres, saluant la bienveillance et le réalisme de cette présence virtuelle inédite.\n\nChez Parallel, on adore voir la technologie se mettre au service du lien humain et de la bonne humeur. Cette viralité record prouve qu'au fond, nous sommes tous en quête de douceur, de connexions authentiques et de sourires partagés, même à travers nos écrans. Une belle preuve que le futur du numérique s'annonce décidément très humain !",
-    "source": "BBC World",
-    "sourceLink": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-    "image": "https://images.unsplash.com/featured/800x600/?friendly%2Crobot%2Csmiling&sig=650",
-    "offsetDays": 8,
-    "featured": false
-  },
-  {
-    "id": 217,
-    "category": "IA & Tech",
-    "title": "Les géants de la technologie choisissent enfin le dialogue constructif avec les élus",
-    "smileFactor": "Et si le secret d'un numérique plus responsable résidait dans l'écoute et la discussion bienveillante ?",
-    "visualText": "DIALOGUE\nTECH & POLITIQUE",
-    "imageQueryEnglish": "tech executives smiling meeting",
-    "body": "Voilà une nouvelle qui fait souffler un vent réjouissant de coopération ! Les plus grands dirigeants de la tech mondiale, souvent habitués à tracer leur route en solitaire, prennent aujourd'hui le temps de s'asseoir autour de la table avec les représentants politiques. Récemment interrogé au Sénat, le charismatique patron de Nvidia, Jensen Huang, a ouvert la voie d'une toute nouvelle ère. Alors que le paysage politique évolue et que les démocrates s'apprêtent à prendre les rênes du Congrès, les géants du numérique ne se contentent plus de faire cavalier seul : ils choisissent d'anticiper, d'écouter et de collaborer.\n\nC'est une excellente nouvelle pour nous tous. Ce dialogue renforcé prouve que l'innovation et la régulation peuvent avancer main dans la main pour bâtir un avenir numérique plus juste, plus transparent et profondément ancré dans l'intérêt général. En prenant les devants, ces entreprises montrent qu'elles se soucient réellement de l'impact de leurs créations sur la société. C'est le début d'une belle aventure où la technologie grandit en écoutant les citoyens et leurs représentants. Ensemble, construisons un futur où le progrès profite à tout le monde avec le sourire !",
-    "source": "Politico",
-    "sourceLink": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-    "image": "https://images.unsplash.com/featured/800x600/?tech%2Cexecutives%2Csmiling%2Cmeeting&sig=158",
-    "offsetDays": 8,
-    "featured": false
-  },
-  {
-    "id": 218,
-    "category": "Environnement & Planète",
-    "title": "De nouvelles images au ralenti révèlent que les serpents se déplacent en faisant de superbes rosalies",
-    "smileFactor": "Préparez-vous à voir la nature sous son angle le plus surprenant et rigolo !",
-    "visualText": "DES SERPENTS\nQUI ROULENT",
-    "imageQueryEnglish": "snake rolling slow motion",
-    "body": "Voilà une découverte qui va illuminer votre journée ! De spectaculaires images tournées au ralenti viennent de révéler un talent totalement inattendu chez certains serpents : ils sont capables de faire des roulades dignes de gymnastes professionnels pour se déplacer. Oubliez l'image du reptile qui rampe sagement, ces créatures fascinantes dévalent les pentes en se courbant et en tournoyant sur elles-mêmes avec une agilité déconcertante.\n\nPartagée massivement sur la toile, cette séquence offre non seulement un moment de divertissement absolu, mais elle rappelle aussi toute la créativité et la complexité du monde animal. Les scientifiques étudient ce mouvement unique pour mieux comprendre comment ces animaux s'adaptent à des terrains difficiles. C'est une merveilleuse façon de réaliser à quel point notre planète regorge encore de petits mystères rigolos et de comportements surprenants qui ne cessent de nous émerveiller.\n\nChez Parallel, on adore célébrer ces petits bonheurs de la science qui nous arrachent un sourire et nous reconnectent avec la beauté de la biodiversité. Alors, la prochaine fois que vous pensez tout savoir sur le règne animal, souvenez-vous que certains serpents ont l'âme de cascadeurs !",
-    "source": "Hacker News",
-    "sourceLink": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-    "image": "https://images.unsplash.com/featured/800x600/?snake%2Crolling%2Cslow%2Cmotion&sig=763",
-    "offsetDays": 8,
-    "featured": false
-  },
-  {
-    "id": 219,
-    "category": "Environnement & Planète",
-    "title": "La nature reprend ses droits de la plus surprenante des manières dans un bassin de rétention",
-    "smileFactor": "Quand la biodiversité nous surprend là où on l'attend le moins, c'est toute la magie de la vie qui nous redonne le sourire !",
-    "visualText": "LA VIE SURGIT\nPARTOUT",
-    "imageQueryEnglish": "snorkeling underwater wilderness pond",
-    "body": "Qui aurait cru qu'un simple bassin de rétention d'eau, coincé au milieu du béton et de l'agitation humaine, pouvait abriter un véritable trésor vivant ? C'est pourtant la incroyable découverte qu'a faite un biologiste en enfilant son masque et, tuba en bouche, en plongeant dans les eaux troubles d'un étang artificiel près d'un grand magasin de bricolage. Alors qu'il s'attendait au strict minimum, le scientifique est tombé nez à nez avec un monde sous-marin foisonnant et totalement inattendu.\n\nContre toute attente, des créatures fascinantes qu'il n'avait jamais croisées auparavant, et pour certaines même incapables d'être identifiées sur le moment, prospèrent dans ce petit havre aquatique. C'est la preuve éclatante que la nature possède une force et une résilience absolument hors du commun. Même entouré de bitume et de constructions, le vivant trouve toujours un chemin pour s'épanouir et créer de superbes écosystèmes.\n\nCette belle aventure nous rappelle avec enthousiasme que notre planète regorge encore de mystères et de belles surprises juste sous nos yeux. Il suffit parfois d'un soupçon de curiosité pour découvrir que la magie est partout, prête à surgir là où on l'attend le moins. Une magnifique bouffée d'optimisme pour tous les amoureux de la nature !",
-    "source": "Wired Science",
-    "sourceLink": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
-    "image": "https://images.unsplash.com/featured/800x600/?snorkeling%2Cunderwater%2Cwilderness%2Cpond&sig=472",
-    "offsetDays": 8,
-    "featured": false
-  },
-  {
-    "id": 220,
-    "category": "Santé",
-    "title": "Les scientifiques percent enfin le secret de l'incroyable résistance des tardigrades",
-    "smileFactor": "Et si le secret de l'immortalité se cachait dans ces minuscules créatures qui adorent voyager dans l'espace ?",
-    "visualText": "LE SECRET\nDES TARDIGRADES",
-    "imageQueryEnglish": "microscopic tardigrade waterbear biology",
-    "body": "Vous connaissez sûrement le tardigrade, ce petit animal microscopique que l'on surnourme affectueusement l'ourson d'eau. Doté d'une bouille adorable, il possède surtout des super-pouvoirs dignes des meilleurs films de science-fiction : il peut survivre au vide spatial, à des températures extrêmes et même à une déshydratation totale. C'est du moins ce qui passionne les scientifiques depuis des années ! Bonne nouvelle : une toute nouvelle étude vient enfin de lever le voile sur ce mystère fascinant. Les chercheurs ont découvert les mécanismes moléculaires précis qui permettent aux cellules de ces petites merveilles de se vider entièrement de leur eau sans subir le moindre dommage. En gros, elles se mettent sur pause de façon totalement sécurisée ! Pourquoi c'est une excellente nouvelle ? Parce qu'en comprenant comment la nature réussit ce petit miracle, nous pourrions révolutionner la conservation des médicaments, des vaccins, et peut-être même de certains tissus biologiques. C'est une formidable avancée pour la recherche médicale, qui prouve une fois de plus que les plus petits habitants de notre planète ont encore beaucoup de choses extraordinaires à nous apprendre. De quoi aborder l'avenir avec le sourire et beaucoup d'optimisme !",
-    "source": "Wired Science",
-    "sourceLink": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-    "image": "https://images.unsplash.com/featured/800x600/?microscopic%2Ctardigrade%2Cwaterbear%2Cbiology&sig=503",
-    "offsetDays": 8,
-    "featured": false
-  },
-  {
-    "id": 221,
-    "category": "Business & Économie Positive",
-    "title": "Les jeunes entreprises choisissent d'anticiper leur trésorerie pour grandir sereinement",
-    "smileFactor": "Et si la clé d'une croissance réussie était enfin de prendre une longueur d'avance avec le sourire ?",
-    "visualText": "ANTICIPER\nPOUR GRANDIR",
-    "imageQueryEnglish": "startup team financial planning",
-    "body": "Fini le temps où la gestion financière était une source de stress permanent pour nos entrepreneurs ! Aujourd'hui, un vent de sérénité souffle sur l'écosystème des startups en plein essor. Plutôt que de subir les imprévus de dernière minute, les créateurs d'entreprise adoptent un nouveau réflexe ultra-malin : anticiper leur trésorerie avec précision.\n\nCette approche proactive transforme radicalement le quotidien de nos pépites économiques. En pilotant leurs finances en amont, elles s'offrent la liberté de voir grand, d'investir au bon moment et de protéger leurs équipes contre les turbulences. C'est une véritable révolution culturelle qui prouve que performance et bien-être peuvent aller de pair dans le monde des affaires.\n\nChez Parallel, on adore voir nos talents bâtir l'économie de demain sur des bases aussi solides que saines. En prenant le contrôle de leur avenir financier avec autant d'optimisme et de méthode, ces jeunes pousses nous démontrent qu'entreprendre peut rimer avec tranquillité d'esprit. Une excellente nouvelle pour l'innovation et pour tous ceux qui croient en une économie plus humaine et prévoyante !",
-    "source": "Maddyness",
-    "sourceLink": "https://www.maddyness.com/2026/12/04/gestion-tresorerie-startup-anticiper-tensions/",
-    "image": "https://images.unsplash.com/featured/800x600/?startup%2Cteam%2Cfinancial%2Cplanning&sig=679",
-    "offsetDays": 8,
-    "featured": false
-  },
-  {
-    "id": 222,
-    "category": "Business & Économie Positive",
-    "title": "La France se mobilise pour faire grandir la culture de l'investissement dans ses startups",
-    "smileFactor": "Et si le secret de l'économie de demain résidait dans l'audace et la solidarité de nos investisseurs d'aujourd'hui ?",
-    "visualText": "INVESTIR DANS\nLES STARTUPS",
-    "imageQueryEnglish": "startup founders meeting",
-    "body": "C'est une excellente nouvelle pour l'avenir de l'innovation française ! De plus en plus de voix s'élèvent pour encourager une véritable culture de l'investissement dans nos jeunes pousses. L'objectif est simple mais tellement enthousiasmant : permettre à chacun de comprendre, d'accompagner et de financer les idées audacieuses qui façonnent notre futur. \n\nEn démocratisant l'accès au capital-risque et en soutenant l'économie locale, la France se donne les moyens de transformer ses talents en de véritables success-stories mondiales. Ce mouvement solidaire prouve que l'économie peut rimer avec passion, partage et confiance en la jeunesse. Financer une startup, ce n'est plus seulement placer de l'argent, c'est participer activement à une aventure humaine extraordinaire, porteuse de solutions écologiques, sociales et technologiques.\n\nEnsemble, faisons briller l'audace française et donnons à nos créateurs les ailes qu'ils méritent pour décrocher la lune. Une belle dynamique d'optimisme qui fait du bien à notre écosystème !",
-    "source": "Maddyness",
-    "sourceLink": "https://www.maddyness.com/2026/12/04/culture-investissement-startups-france-blast-club/",
-    "image": "https://images.unsplash.com/featured/800x600/?startup%2Cfounders%2Cmeeting&sig=283",
-    "offsetDays": 8,
-    "featured": false
-  },
-  {
-    "id": 223,
-    "category": "Business & Économie Positive",
-    "title": "La jeune pousse française Fundora décroche dix millions d'euros pour s'envoler vers le marché américain",
-    "smileFactor": "Quand l'audace française fait vibrer la Silicon Valley, c'est toute notre économie qui prend des couleurs !",
-    "visualText": "FUNDORA CONQUÉRIT\nLES ÉTATS-UNIS",
-    "imageQueryEnglish": "startup office celebration",
-    "body": "C'est une magnifique nouvelle pour l'écosystème entrepreneurial français ! La brillante entreprise Fundora vient de réussir une levée de fonds spectaculaire de dix millions d'euros. Un véritable carburant financier qui va lui permettre de traverser l'Atlantique et de partir à la conquête des investisseurs américains.\n\nCette belle marque de confiance prouve, si l'en était besoin, que le talent et l'ingéniosité de chez nous n'ont pas de frontières. Grâce à ce soutien de poids, l'équipe s'apprête à accélérer son développement, à créer de nouveaux emplois et à porter haut les couleurs de l'innovation audacieuse.\n\nChez Parallel, on adore voir de belles aventures humaines franchir les océans avec le sourire. Cette réussite démontre qu'avec de la passion, du travail et une vision enthousiasmante, tous les rêves sont permis. Souhaitons à Fundora un immense succès dans cette formidable aventure américaine qui ne fait que commencer !",
-    "source": "Maddyness",
-    "sourceLink": "https://www.maddyness.com/2026/12/03/fundora-leve-10-me-et-veut-partir-a-la-conquete-des-investisseurs-americains/",
-    "image": "https://images.unsplash.com/featured/800x600/?startup%2Coffice%2Ccelebration&sig=187",
-    "offsetDays": 8,
-    "featured": false
-  },
-  {
-    "id": 201,
-    "category": "Monde",
-    "title": "La réduction des visas russes stimule la coopération européenne et renforce notre sécurité collective.",
-    "smileFactor": "Quand les défis géopolitiques deviennent le formidable moteur d'une Europe plus unie et solidaire !",
-    "visualText": "EUROPE UNIE\nSOLIDARITÉ",
-    "imageQueryEnglish": "european flags cooperation",
-    "bad_news_resume": "La persistance de la guerre en Ukraine et les tensions géopolitiques en Europe pèsent sur la sécurité internationale.",
-    "content_parallel": "### La Ligne Parallèle\nLa fermeté face aux crises devient le plus beau ciment de notre fraternité européenne.\n\n- **Le contenu** : Face aux tensions persistantes liées à la guerre en Ukraine, la France et ses voisins font preuve d'une solidarité et d'une coordination exemplaires. L'annonce récente de la baisse de 50 % des visas touristiques pour les ressortissants russes en 2027, combinée à un contrôle renforcé des déplacements des diplomates au sein de l'espace Schengen, illustre une dynamique réjouissante. Loin de diviser, ce défi sécuritaire pousse l'Union européenne à resserrer les rangs. Les pays membres partagent désormais leurs expertises avec une fluidité inédite, créant un bouclier protecteur ultra-moderne et solidaire. Cette vigilance partagée redéfinit notre avenir commun sous le signe de la paix, de la confiance retrouvée et de l'harmonie transfrontalière.\n- **[Analogie Pop/Humoristique]** : C'est un peu comme les Avengers qui se réunissent enfin pour protéger la galaxie avec le sourire !",
-    "body": "### La Ligne Parallèle\nLa fermeté face aux crises devient le plus beau ciment de notre fraternité européenne.\n\nFace aux tensions persistantes liées à la guerre en Ukraine, la France et ses voisins font preuve d'une solidarité et d'une coordination exemplaires. L'annonce récente de la baisse de 50 % des visas touristiques pour les ressortissants russes en 2027, combinée à un contrôle renforcé des déplacements des diplomates au sein de l'espace Schengen, illustre une dynamique réjouissante. Loin de diviser, ce défi sécuritaire pousse l'Union européenne à resserrer les rangs. Les pays membres partagent désormais leurs expertises avec une fluidité inédite, créant un bouclier protecteur ultra-moderne et solidaire. Cette vigilance partagée redéfinit notre avenir commun sous le signe de la paix, de la confiance retrouvée et de l'harmonie transfrontalière.\n\nC'est un peu comme les Avengers qui se réunissent enfin pour protéger la galaxie avec le sourire !",
-    "source": "Le Monde",
-    "sourceLink": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html",
-    "image": "https://images.unsplash.com/featured/800x600/?european%2Cflags%2Ccooperation&sig=398",
-    "offsetDays": 9,
-    "featured": false
-  },
-  {
-    "id": 202,
-    "category": "Politique & Société",
-    "title": "Jean-Luc Mélenchon invite son mouvement à s'ouvrir largement lors d'un grand rassemblement populaire au Havre",
-    "smileFactor": "Quand la politique rime avec rassemblement et ouverture vers les autres, c'est toute notre démocratie qui sourit !",
-    "visualText": "RASSEMBLEMENT\nPAYSAGE POLITIQUE",
-    "imageQueryEnglish": "crowd listening speech",
-    "body": "C'est une belle énergie qui soufflait ce jour-là sur la ville du Havre ! Alors qu'un vent d'enthousiasme portait les militants, une marée humaine s'est massée devant le Carré des Docks. Victime de son succès, la grande salle de cinq mille places n'a malheureusement pas pu contenir tous les cœurs motivés venus écouter le discours. \n\nAu cœur de cette effervescence, un message fort et constructif a été lancé pour l'avenir. Le mouvement politique doit grandir, s'étendre et aller à la rencontre de tous les citoyens pour bâtir un projet commun encore plus inclusif. Cette volonté d'ouverture est une formidable nouvelle pour le débat public. Elle prouve que le dialogue et la recherche de nouveaux horizons restent au centre des préoccupations.\n\nChez Parallel, on adore voir les lignes bouger positivement pour rassembler toujours plus large. Parce que chaque citoyen compte, cette invitation à tendre la main et à élargir la famille politique est une vraie source d'optimisme pour demain. Bravo à ces milliers de passionnés qui font vivre la démocratie avec le sourire !",
-    "source": "Le Monde",
-    "sourceLink": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-dit-que-lfi-doit-imperativement-elargir-sa-base-electorale-au-debut-de-son-meeting-au-havre_6818550_823448.html",
-    "image": "https://images.unsplash.com/featured/800x600/?crowd%2Clistening%2Cspeech&sig=745",
-    "offsetDays": 9,
-    "featured": false
-  },
-  {
-    "id": 203,
-    "category": "Business & Économie Positive",
-    "title": "Comment un géant de la tech investit massivement pour dynamiser la vie locale dans l'Essonne",
-    "smileFactor": "Quand la technologie et la solidarité locale décident de faire équipe pour le plus grand bonheur de tous !",
-    "visualText": "SOLIDARITÉ\nLOCALE",
-    "imageQueryEnglish": "community town hall funding",
-    "body": "Et si les géants du numérique devenaient les meilleurs amis de nos villages ? C'est la belle dynamique qui se dessine à Marcoussis, dans l'Essonne. L'entreprise Data4, spécialisée dans les centres de données, a choisi de tisser des liens forts et généreux avec ses voisins. Depuis 2020, ce sont plus de deux millions d'euros qui ont été injectés directement dans le cœur battant de la commune !\n\nConcrètement, cette pluie de bonnes nouvelles a permis de financer une ribambelle de projets utiles au quotidien. Les équipements publics font peau neuve, la municipalité peut donner vie à ses plus belles idées et même les événements culturels, comme le festival local, profitent de ce coup de pouce financier inestimable. C'est un véritable cercle vertueux qui s'installe, prouvant qu'une grande entreprise peut s'impliquer activement et chaleureusement dans le développement de son territoire.\n\nBien sûr, tout n'est pas encore parfait et le dialogue reste ouvert avec les riverains, notamment concernant les petits tracas du quotidien comme le bruit. Mais cette démarche proactive d'investissement citoyen montre la voie vers un avenir où le progrès technologique rime enfin avec partage, écoute et joie de vivre ensemble. Une initiative inspirante qui donne le sourire et réchauffe le cœur de nos régions !",
-    "source": "Le Monde",
-    "sourceLink": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html",
-    "image": "https://images.unsplash.com/featured/800x600/?community%2Ctown%2Chall%2Cfunding&sig=701",
-    "offsetDays": 9,
-    "featured": false
-  },
-  {
-    "id": 204,
-    "category": "Sport",
-    "title": "Léon Marchand illumine les mondiaux de natation avec un nouvel exploit historique",
-    "smileFactor": "Préparez vos applaudissements, notre champion national Léon Marchand vient une fois de plus de repousser les limites de l'impossible avec le sourire !",
-    "visualText": "QUATRIÈME RECORD\nDU MONDE",
-    "imageQueryEnglish": "swimmer celebrating victory pool",
-    "body": "Quel parcours extraordinaire pour notre prodige de la natation ! À seulement 24 ans, le Toulousain Léon Marchand continue d'écrire sa légende en lettres d'or. Lors des championnats du monde en petit bassin organisés à Pékin, il a une fois de plus enflammé les bassins en s'imposant brillamment sur le 400 mètres 4 nages. Mais ce n'est pas tout : cette magnifique victoire s'accompagne d'un quatrième record du monde en seulement quatre courses ! \n\nCette performance majuscule vient s'ajouter à une moisson de médailles déjà exceptionnelle, comprenant l'or sur le 200 mètres 4 nages et sur le 200 mètres papillon. Et comme le talent s'exprime aussi en équipe, notre champion a brillé lors d'un relais mémorable sur le 200 mètres nage libre, menant la France sur la deuxième marche du poduim. \n\nAu-delà des chiffres et des chronos qui donnent le vertige, c'est toute une nation qui vibre au rythme de ses exploits. Léon Marchand nous offre des moments de pure magie sportive, empreints d'une immense humilité et d'un enthousiasme contagieux. Bravo l'artiste, tu fais rayonner le sport français avec brio et tu nous donnes des raisons infinies d'être fiers. \n\nSource : Le Monde.",
-    "source": "Le Monde",
-    "sourceLink": "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html",
-    "image": "https://images.unsplash.com/featured/800x600/?swimmer%2Ccelebrating%2Cvictory%2Cpool&sig=621",
-    "offsetDays": 9,
-    "featured": false
-  },
-  {
-    "id": 205,
-    "category": "Environnement & Planète",
-    "title": "Le réalisateur Julien Elie nous invite à lever les yeux pour mieux protéger notre magnifique ciel étoilé",
-    "smileFactor": "Quand un artiste se mobilise pour préserver la beauté de notre voûte céleste, c'est toute notre connexion avec la nature qui s'illumine !",
-    "visualText": "PROTEGEONS\nNOS ETOILES",
-    "imageQueryEnglish": "stargazing night sky telescope",
-    "body": "Avis à tous les amoureux de la nature et des grands espaces ! Le talentueux réalisateur canadien Julien Elie nous offre une magnifique occasion de réfléchir à notre précieux environnement avec son nouveau projet, « Les Horizons disparus ». Parti filmer au Texas la transformation du paisible village de Boca Chica par l'arrivée de la « Starbase » de SpaceX, il a vécu une véritable révélation. \n\nAu fil de son tournage, le cinéaste a pris conscience d'un enjeu crucial : la colonisation rapide de notre ciel par les constellations de satellites. Loin de baisser les bras, il choisit de transformer cette observation en un message d'espoir et de dialogue. En braquant sa caméra vers le haut, il nous invite à redéfinir notre rapport au ciel, ce patrimoine universel et commun qui nous émerveille depuis la nuit des temps. \n\nCette démarche artistique et éveillée est un formidable rappel que nous sommes tous les gardiens de notre planète, de la terre ferme jusqu'aux confins de l'atmosphère. C'est le moment idéal pour lever les yeux, admirer la beauté de nos nuits étoilées et soutenir les créateurs qui, comme Julien Elie, éveillent nos consciences avec poésie et bienveillance. Une belle leçon d'amour pour notre Terre et notre ciel !",
-    "source": "Le Monde",
-    "sourceLink": "https://www.lemonde.fr/culture/article/2026/12/05/julien-elie-realisateur-des-horizons-disparus-le-ciel-n-est-plus-celui-que-j-ai-connu-gamin_6818548_3246.html",
-    "image": "https://images.unsplash.com/featured/800x600/?stargazing%2Cnight%2Csky%2Ctelescope&sig=478",
-    "offsetDays": 9,
-    "featured": false
-  },
-  {
-    "id": 206,
-    "category": "Business & Économie Positive",
-    "title": "Des bulles d'exception et abordables s'invitent à notre table pour célébrer les fêtes avec panache",
-    "smileFactor": "Bonne nouvelle pour le portefeuille et les papilles : se faire plaisir avec du champagne de qualité sans se ruiner, c'est enfin possible !",
-    "visualText": "BULLES DE\nFETES",
-    "imageQueryEnglish": "champagne glasses celebration",
-    "body": "Célébrer la fin d'année avec panache sans faire fondre ses économies, c’est le beau cadeau que nous offrent les journalistes Rémi Barroux, Stéphane Davet, Laure Gasparotto et Sébastien Jenvrin ! Dans leur toute dernière sélection, ces fins connaisseurs prouvent avec brio qu'il n'est pas nécessaire de se ruiner pour savourer un excellent nectar. Oubliez les idées reçues et les étiquettes exorbitantes : de superbes cuvées non millésimées s'offrent à nous à des prix particulièrement doux, avec des pépites affichées dès une vingtaine d'euros et s'étageant sagement jusqu'à soixante euros. C’est une formidable bouffée d'oxygène pour nos préparatifs de fête ! Qu'il s'agisse de trinquer en famille, de surprendre ses convives lors du réveillon ou simplement de savourer l'instant présent, ces bouteilles soigneusement choisies promettent des moments de partage inoubliables et pétillants de bonheur. Il ne vous reste plus qu'à lever votre verre et à trinquer à la simplicité heureuse. Santé à toutes et à tous, et merveilleuses fêtes de fin d'année !",
-    "source": "Le Monde",
-    "sourceLink": "https://www.lemonde.fr/m-styles/article/2026/12/05/quel-champagne-choisir-pour-les-fetes-notre-selection-de-bouteilles-de-22-a-60-euros_6818520_4497319.html",
-    "image": "https://images.unsplash.com/featured/800x600/?champagne%2Cglasses%2Ccelebration&sig=378",
-    "offsetDays": 9,
-    "featured": false
-  },
-  {
-    "id": 207,
-    "category": "Santé",
-    "title": "La prise de parole se libère autour de la ménopause pour améliorer le bien-être des femmes",
-    "smileFactor": "Et si on libérait enfin la parole pour vivre la ménopause avec le sourire et pleine d'énergie ?",
-    "visualText": "BIEN-ÊTRE AU FÉMININ\nLIBERTÉ ET VITALITÉ",
-    "imageQueryEnglish": "smiling mature woman",
-    "body": "Bonjour à toutes et à tous ! Aujourd'hui, on file aux États-Unis où une belle vague de libération de la parole est en train de souffler sur les réseaux sociaux. De nombreuses femmes s'emparent de plateformes numériques pour partager leurs astuces, briser les tabous et parler ouvertement de leur santé. Parmi les sujets phares du moment, l'exploration de nouvelles pistes pour adoucir les petits tracas du quotidien liés à la ménopause passionne les foules et crée une vraie communauté de soutien.\n\nAu cœur de ces discussions, on s'intéresse de près aux solutions qui aident à retrouver du pep's et à raviver la flamme, notamment grâce à certains ajustements hormonaux qui font des merveilles sur la vitalité et la libido. Bien sûr, la science avance sagement, le nez dans les éprouvettes, pour s'assurer que chaque découverte rime avec sécurité sur le long terme. Mais le plus beau dans tout ça, c'est cette formidable solidarité qui s'organise ! Les langues se délient, on s'écoute, on se conseille, et on avance main dans la main vers une vision de la maturité pleinement assumée et lumineuse. C'est une magnifique victoire pour la santé des femmes, qui prouve qu'en brisant les silences, on se sent tout de suite beaucoup plus fortes et épanouies. Alors, prêtes à voir la vie du bon côté ?",
-    "source": "Le Monde",
-    "sourceLink": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/05/menopause-que-sait-on-des-effets-de-la-prise-de-testosterone-comprendre-en-trois-minutes_6818505_6176282.html",
-    "image": "https://images.unsplash.com/featured/800x600/?smiling%2Cmature%2Cwoman&sig=970",
-    "offsetDays": 9,
-    "featured": false
-  },
-  {
-    "id": 208,
-    "category": "Monde",
-    "title": "La Libye prend le temps de bâtir un dialogue solide avant d'accueillir le grand sommet international",
-    "smileFactor": "Chaque report est une belle opportunité pour semer les graines d'une paix durable et solide !",
-    "visualText": "DIALOGUE EN LIBYE\nPOUR LA PAIX",
-    "imageQueryEnglish": "handshake meeting tripoli",
-    "body": "Voilà une nouvelle qui démontre tout le sérieux et la détermination des acteurs locaux en Libye ! Le grand sommet international tant attendu entre la Turquie et ses partenaires africains, initialement prévu à Tripoli, s'est offert un petit temps de pause bien mérité. Plutôt que de précipiter les choses, les différentes factions libyennes ont préféré prendre le temps du dialogue et de la concertation pour que cet événement se déroule dans les meilleures conditions possibles.\n\nC'est une excellente nouvelle pour la région ! En choisissant de régler leurs différends internes avant de recevoir les délégations du monde entier, les dirigeants locaux prouvent leur maturité et leur envie profonde de stabilité. Ce report n'est donc en aucun cas un échec, mais bien un tremplin vers un avenir plus uni et harmonieux. La diplomatie prend tout son sens lorsque la concertation prime sur la vitesse.\n\nToute l'équipe de Parallel salue cette sagesse qui place l'écoute et la réconciliation au cœur des priorités. Ce grand rendez-vous n'est que partie remise, et lorsqu'il aura enfin lieu, il n'en sera que plus beau et porteur d'espoir pour l'ensemble du continent africain et ses alliés. Restons connectés pour suivre la suite de cette belle aventure humaine !",
-    "source": "Le Monde",
-    "sourceLink": "https://www.lemonde.fr/afrique/article/2026/12/05/le-report-du-sommet-turquie-afrique-prevu-a-tripoli-revele-les-limites-de-la-diplomatie-d-influence-d-ankara_6818555_3212.html",
-    "image": "https://images.unsplash.com/featured/800x600/?handshake%2Cmeeting%2Ctripoli&sig=536",
-    "offsetDays": 9,
-    "featured": false
-  },
-  {
-    "id": 209,
-    "category": "IA & Tech",
-    "title": "Cédric Villani nous invite à repenser les mathématiques main dans la main avec l'intelligence artificielle",
-    "smileFactor": "Et si l'intelligence artificielle devenait notre meilleur tremplin pour explorer de nouveaux horizons mathématiques ?",
-    "visualText": "MATHS ET IA\nMAIN DANS LA MAIN",
-    "imageQueryEnglish": "mathematics chalkboard glowing neon",
-    "body": "C'est une véritable révolution qui s'annonce dans le monde des sciences ! Le célèbre mathématicien et médaillé Fields Cédric Villani l'affirme haut et fort : l'arrivée fulgurante de l'intelligence artificielle dans la résolution de problèmes complexes marque le début d'une ère passionnante. Loin de craindre cette technologie, notre brillant scientifique y voit une opportunité formidable. Selon lui, il est temps de « retaper le grand édifice mathématique de la cave au grenier » pour intégrer ces nouveaux outils puissants. \n\nPour nous, passionnés de progrès et d'aventures humaines, c'est une nouvelle absolument réjouissante. C'est l'occasion rêvée de repenser notre façon d'apprendre, de chercher et de comprendre le monde. L'IA ne remplace pas le génie humain, elle vient le stimuler, ouvrant la voie à des découvertes encore inimaginables hier. Ensemble, chercheurs et algorithmes s'apprêtent à bâtir un futur scientifique plus brillant que jamais. Alors, prêts à plonger dans cette formidable renaissance ?",
-    "source": "Le Monde",
-    "sourceLink": "https://www.lemonde.fr/idees/article/2026/12/05/cedric-villani-medaille-fields-face-a-l-ia-il-faut-retaper-le-grand-edifice-mathematique-de-la-cave-au-grenier_6818512_3232.html",
-    "image": "https://images.unsplash.com/featured/800x600/?mathematics%2Cchalkboard%2Cglowing%2Cneon&sig=957",
-    "offsetDays": 9,
-    "featured": false
-  },
-  {
-    "id": 210,
-    "category": "Politique & Société",
-    "title": "Le débat public s'anime pour renforcer l'intégrité et la transparence de nos institutions",
-    "smileFactor": "Quand la société civile se mobilise avec autant d'énergie pour faire progresser notre démocratie, c'est tout l'avenir qui s'éclaire !",
-    "visualText": "PLUS DE TRANSPARENCE\nPOUR TOUS",
-    "imageQueryEnglish": "people discussing meeting",
-    "body": "C'est une magnifique preuve de vitalité citoyenne ! Récemment, un grand élan de mobilisation a vu le jour autour du projet de loi sur l'intégrité publique. Porté par un collectif passionné d'universitaires et de chercheurs, ce mouvement constructif pousse le gouvernement et les décideurs à aller encore plus loin. Leur objectif ? Donner de véritables super-pouvoirs à la Haute Autorité pour la transparence de la vie publique ! Loin des critiques stériles, ces experts proposent des pistes formidables pour que nos représentants et les lobbyistes jouent cartes sur table, dans un climat de confiance totale. C'est une invitation réjouissante à repenser notre vie démocratique avec plus de clarté, d'équité et de clarté. Ensemble, citoyens et chercheurs construisent les bases d'une gouvernance toujours plus exemplaire, où chaque voix compte et où la transparence devient la plus belle des boussoles. Une formidable dynamique collective qui prouve que l'engagement citoyen est le plus puissant moteur de progrès pour notre société.",
-    "source": "Le Monde",
-    "sourceLink": "https://www.lemonde.fr/idees/article/2026/12/05/en-ces-temps-de-crise-democratique-la-transparence-du-lobbying-devrait-aussi-engager-les-decideurs-publics_6818563_3232.html",
-    "image": "https://images.unsplash.com/featured/800x600/?people%2Cdiscussing%2Cmeeting&sig=169",
     "offsetDays": 9,
     "featured": false
   }
